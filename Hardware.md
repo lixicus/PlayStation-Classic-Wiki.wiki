@@ -100,6 +100,7 @@ Create a ssid.cfg file
 First line SSID Second line password.
 
 Example:
+
     MicrowaveToasterSSID
     MicrowavedBananasPassword
 
