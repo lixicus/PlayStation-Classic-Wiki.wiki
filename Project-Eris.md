@@ -313,3 +313,10 @@
 <a href="https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Files/projectErisUI_experimental_test.zip" rel="nofollow">Download</a> &gt; Replace exe</li>
 </ul>
 
+# How to add PSX games (Transfer Folder)
+
+<ul>
+<li>Place your PSX games into the <code>transfer\</code> folder</li>
+<li>They must be in <code>.bin/.cue</code>, <code>.pbp</code>, <code>.img</code>, or <code>.iso</code> format</li>
+<li>No sub folders</li>
+</ul>
