@@ -323,9 +323,13 @@
 
 # How to add games via FTP
 
-Using a FTP program as [WinSCP](https://winscp.net/eng/download.php) to login in Project Eris.
+Using a FTP program such as [WinSCP](https://winscp.net/eng/download.php) to SSH in Project Eris.
 
 What are the default Project Eris SSH login details? 
+
+For starters you need to connect to the wifi via dongle and look into wifi settings for the IP of PSC
+Example:
+> 169.254.215.100
 
 HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 22 
 
