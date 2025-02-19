@@ -272,7 +272,7 @@ Then you will be in xinput mode so your controller will work like an standard xb
 
 # Disabling the front usb ports current limiter
 
-Luckily, the current limiter chip's documentation is widely available. If
+Luckily, the [current limiter chip's documentation](http://www.ti.com/lit/ds/symlink/tps2553d.pdf) is widely available. If
 we look at pin 5 (ILIM), we can see that the resistance value on that pin
 determines the max amount of current allowed to flow through the 5v
 power rail, with a low resistance value allowing the most amount of
