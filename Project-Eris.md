@@ -352,4 +352,16 @@ Copy the theme files on the USB in the
 
 > <p>\project_eris\mods </p>
 
-# How to add Custom Mods
+# How to add and modify Custom Mods
+
+Install:
+
+Copy the .mod package to your USB to: 
+
+    `USB:/project_eris/mods/'
+
+Modify: 
+
+Copy all your `required` files to: 
+
+    `USB:/project_eris/etc/project_eris/SUP/launchers/'example_folder'/`
