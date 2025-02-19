@@ -350,7 +350,7 @@ To add a custom cover the cover image must share the same filename as the game o
 
 Copy the theme files on the USB in the
 
-> <p>\project_eris\mods </p> folder 
+> <p>\project_eris\mods </p>
 
 # How to add Custom Mods
 
