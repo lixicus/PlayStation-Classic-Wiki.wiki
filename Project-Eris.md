@@ -218,4 +218,4 @@
 > Example:
 
     MicrowaveToasterSSID
-MicrowavedBananasPassword
+    MicrowavedBananasPassword
