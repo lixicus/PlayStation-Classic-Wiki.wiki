@@ -1,3 +1,59 @@
+# Using a USB Drive
+
+Sony imposed a hardware limitation on the front ports of the PSC. They
+put a chip on the 5v USB power rail (a TPS2553) which controls how
+much current can be drawn at the port. A USB device will always be
+rated at 5v (per USB 2.0 spec), but it will draw a variable amount of
+current.
+For those not familiar with the fundamentals of electricity, current is the
+rate of flow of electrons in a circuit. If we use water flowing through a
+pipe as an example, the current would be how fast the water is moving
+through the pipe.
+Circuit breakers in your home work similar to how the TPS2553 works
+on the PSC. Most of us have tripped a circuit breaker before by
+overloading a circuit in our home. e.g. if you run the microwave at the
+same time as your hair dryer, and then your fridge's compressor turns
+on, the breaker will flip because there's too much current being drawn
+by the circuit. This is a protection mechanism as too much current can
+create some scary results.
+There's a couple differences between a circuit breaker and the TPS2553:
+A circuit breaker is usually rated as something like 15 amps, or 30
+amps. The TPS2553 on the PSC will "trip" at 100 milliamps.
+The TPS2553 will not completely shut down when it "trips". It just
+won't supply more than the max amount of current to the circuit.
+
+limiting chip, why doesn't my drive work? Or, conversely, why does
+my drive work?
+Ok, sorry, a bit more learning to be done. The USB spec does current in
+terms of unit loads. As far as I understand it (and please correct me if
+I'm wrong), a USB device when plugged in will draw 1 unit load, and
+after configuration/enumeration (a handshake between the host and
+device sharing metadata about the device), a limit of a max of 5 unit
+loads. In USB 1.1/2.0, this comes out to 100mA/unit load or a max of
+500mA per port. Some devices implement this behavior, others just
+give unrestricted access to the host's 5v power rail. In USB 3.0+ devices
+on the other hand, unit loads are 150mA and devices can draw up to 6
+unit loads (or rather, a max of 900mA total).
+So what does this mean for the PSC? Well, most (and I'd almost argue to
+say nearly all) USB storage devices are going to be rated at 500mA or
+greater. <100mA devices usually only constitute peripherals like mice,
+keyboards, gamepads, etc. When an electrical device tries to consume
+more current than is available, parts of the circuit can fail and become
+unstable. Going back to home electrical, these are called brownouts. A
+brownout in USB drives can cause data corruption or just general
+incompatibility. It's generally not harmful to the device itself, but it's
+certainly less than ideal.
+100mA just isn't going to cut it for most/all USB drives.
+OK, drives probably need at least 500mA, up to 900mA if it's a USB 3
+drive. How do we get around this with the PSC?
+We have a couple options to remedy this:
+We can find a unicorn drive that just happens to work with 100mA
+and won't brown out
+We can supply enough current to USB drive through other means
+We can disable the current limiter circuit for the USB ports
+Supplying enough current through other means
+The most popular version of this is probably to use a powered USB hub.
+
 # Using a HDD
 
 PSC suports up to 2TB external HDD for storage. The PSC does NOT support all manufacturers' hdds, so use Western Digital drives. Format as MBR/EXFat & connect via OTG with a sufficiently capable power brick. Unfortunately, GPT/NTFS formats are NOT supported by the PSC. If you buy a new drive, you'll need to format it as WD uses the GPT format, stock won't be recognized.
