@@ -290,3 +290,13 @@ nothing to indicate that the system was being damaged in any way, so
 this method should be considered safe. The power rail traces for the
 front ports are beefy enough where it should be able to handle the
 increased load.
+that's plugged in to 100mA. This is not sufficient for USB drives. To get
+around this you must:
+Hope you hit the USB drive lottery and your drive will work
+without any corruption
+Get yourself a powered USB hub to pick up the slack
+Short the power limiter chip's pin 5 to disable current limiting
+altogether on the front ports
+Use any of the above, run BleemSync 1.1's installer to activate
+OTG support, get an OTG adapter, have a stable system that
+doesn't take up a front port for a USB drive.
