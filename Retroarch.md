@@ -1,5 +1,10 @@
 # Cores
 
+## How to add Cores to Retroarch
+Copy the core files on the USB Drive in 
+
+    \project_eris\opt\retroarch\config\retroarch\cores
+
 # Configs
 
 ## Remove RA Splashscreen
