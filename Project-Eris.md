@@ -330,17 +330,17 @@ For starters you need to connect to the local network via Wifi dongle and look i
 Example IP :
 > 169.254.215.100
 
-What are the default Project Eris SSH login details? 
+* What are the default Project Eris SSH login details? 
 
-HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 22 
+* HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 22 
 
-What are the FTP login details? 
+* What are the FTP login details? 
 
-HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 21
+* HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 21
 
-What are the Telnet login details?
+* What are the Telnet login details?
 
-HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 23
+* HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 23
 
 # How to add Custom Game Covers
 
