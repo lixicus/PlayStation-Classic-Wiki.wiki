@@ -342,6 +342,10 @@ What are the Telnet login details?
 
 HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 23
 
-# Add Custom Game Covers
+# How to add Custom Game Covers
 
 To add a custom cover the cover image must share the same filename as the game only with the png extension. If a custom cover is not provided in the transfer folder the tool will look for a cover image matching the game’s serial number in the covers folder (USB:\project_eris\opt\psc_transfer_tools\covers). JPEG images are also supported by the stock UI however the extension must be changed to “.png” to work with the transfer tool. Note: JPEG files cannot be displayed as thumbnails in RetroArch playlists.
+
+# How to add custome Theme
+
+Just Copy them in F:\project_eris\mods
