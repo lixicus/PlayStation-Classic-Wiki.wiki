@@ -269,3 +269,24 @@ Then you will be in xinput mode so your controller will work like an standard xb
 # PSC Schematic
 
 ![Playstation_Classic_Schematic_by_bakueikozo](https://github.com/user-attachments/assets/a36304f1-e593-4717-871c-5ff5d8df172f)
+
+# Disabling the front usb ports current limiter
+
+Luckily, the current limiter chip's documentation is widely available. If
+we look at pin 5 (ILIM), we can see that the resistance value on that pin
+determines the max amount of current allowed to flow through the 5v
+power rail, with a low resistance value allowing the most amount of
+current through.
+I did a video about this a while back as well as an article on the
+BleemSync GitHub when I was still on the project team. I found out that
+by shorting pin 5 to ground (or the least amount of resistance
+available), it effectively disables the current limiter. I've done this by
+soldering, but I also showed in the video you can do this by using a
+conductive ink pen. I basically recommend doing a short on one side
+between both the resistors to create the short.
+I have been running this solution for months and had my phone do a
+full charge through the system. After letting it run for a while, there was
+nothing to indicate that the system was being damaged in any way, so
+this method should be considered safe. The power rail traces for the
+front ports are beefy enough where it should be able to handle the
+increased load.
