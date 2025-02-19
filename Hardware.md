@@ -147,3 +147,7 @@ Instructions
 Connect your Console to your PC with a USB to micro USB cable capable of data transfer, such as the one that came with the console. Open your SSH software like PuTTY, and connect to your console using the settings listed on the main Project ERIS page.
 
 If you use OTG and Wifi, you can leave your set up as it is, and substitute the IP address for the one you noted from the Wireless menu from your console earlier. You should see the Project ERIS logo in PuTTY when connected to the console.
+
+# PSC Schematic
+
+![Playstation_Classic_Schematic_by_bakueikozo](https://github.com/user-attachments/assets/a36304f1-e593-4717-871c-5ff5d8df172f)
