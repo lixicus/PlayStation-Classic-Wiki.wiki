@@ -328,6 +328,7 @@ Using a FTP program such as [WinSCP](https://winscp.net/eng/download.php) to SSH
 What are the default Project Eris SSH login details? 
 
 For starters you need to connect to the wifi via dongle and look into wifi settings for the IP of PSC
+
 Example:
 > 169.254.215.100
 
