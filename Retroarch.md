@@ -34,3 +34,8 @@ When game is launched with RA, start+select.
 
 Stock emu menu is select+triangle
 High res mode is in both emus
+
+# Hotkeys
+
+Select + Triangle = Special Stock Menu
+Select + Start = Retroarch Menu
