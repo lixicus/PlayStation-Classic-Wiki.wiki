@@ -152,6 +152,30 @@ Connect your Console to your PC with a USB to micro USB cable capable of data tr
 
 If you use OTG and Wifi, you can leave your set up as it is, and substitute the IP address for the one you noted from the Wireless menu from your console earlier. You should see the Project ERIS logo in PuTTY when connected to the console.
 
+# Joystick pairing without using the psc system terminal
+
+To customize the joystick pairing just add in a pair/unpair routine to Eris's network init bash script, this works if you where also having issues with your bluetooth controller having to be re-paired every go around.
+
+You'll have to find the MAC of your controller and replace the one in the example with your own, copy/paste that block at the end of project_eris\etc\project_eris\FUNC\0060_network.funcs, and then add a call to your new function at the end of init_networking()
+
+Like :
+
+  # For wired adapters
+  udhcpc -R -n -p "/var/run/udhcpc.eth0.pid" -i eth0 &
+  # For wireless adapters
+  udhcpc -R -x hostname:"${HOSTNAME}" -t 10 -n -p "/var/run/udhcpc.wlan0.pid" -i wlan0 &
+}
+
+
+Becomes : 
+
+  # For wired adapters
+  udhcpc -R -n -p "/var/run/udhcpc.eth0.pid" -i eth0 &
+  # For wireless adapters
+  udhcpc -R -x hostname:"${HOSTNAME}" -t 10 -n -p "/var/run/udhcpc.wlan0.pid" -i wlan0 &
+unpair_pair_controller
+}
+
 # PSC Schematic
 
 ![Playstation_Classic_Schematic_by_bakueikozo](https://github.com/user-attachments/assets/a36304f1-e593-4717-871c-5ff5d8df172f)
