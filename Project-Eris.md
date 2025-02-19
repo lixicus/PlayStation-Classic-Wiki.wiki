@@ -203,3 +203,19 @@
 </tr>
 </tbody>
 </table>
+
+### Network Manager
+
+<ul>
+<li>Must enable <code>Network Support</code> in the <code>Settings</code> menu</li>
+<li>
+<code>Cannot connect to wpa supplicant</code> error: Create a <code>ssid.cfg</code> file with the first line with your WiFi's <code>ssid</code>. Second line as the <code>password</code>. Place file in <code>project_eris\etc\project_eris\CFG\</code>
+</li>
+<li>Confirm WiFi is working by opening <code>RetroArch</code> &gt; <code>Information</code> &gt; <code>Network Information</code>
+</li>
+</ul>
+
+> Example:
+
+    MicrowaveToasterSSID
+MicrowavedBananasPassword
