@@ -38,3 +38,26 @@
 </tr>
 </tbody>
 </table>
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Step</th>
+<th align="center">Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Step 3</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/install1.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">Step 4</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/install2.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">Step 8</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/install8.png" alt=""></td>
+</tr>
+</tbody>
+</table>
