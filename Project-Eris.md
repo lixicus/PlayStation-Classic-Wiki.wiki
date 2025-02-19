@@ -1,6 +1,6 @@
 # Project Eris Installation
 
-`<table role="table">
+<table role="table">
 <thead>
 <tr>
 <th align="left">Requirements</th>
@@ -37,4 +37,4 @@
 <td align="left"><a href="https://www.partitionwizard.com/free-partition-manager.html" rel="nofollow">Download</a></td>
 </tr>
 </tbody>
-</table>`
+</table>
