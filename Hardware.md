@@ -190,6 +190,11 @@ Enable pairing on the USB Adapter
 
 Once paired, hold Select + Right for 3 seconds until the adapter flashes
 
+# How to enable vibrations on PS4 controller with 8bitdo
+
+Enter RetroArch and hold select and up for 3 seconds.
+Youll be in xinput mode so your controller will work like an standard xbox pad with rumble.
+
 # PSC Schematic
 
 ![Playstation_Classic_Schematic_by_bakueikozo](https://github.com/user-attachments/assets/a36304f1-e593-4717-871c-5ff5d8df172f)
