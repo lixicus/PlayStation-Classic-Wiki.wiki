@@ -329,6 +329,7 @@ For starters you need to connect to the wifi via dongle and look into wifi setti
 
 Example:
 > 169.254.215.100
+
 What are the default Project Eris SSH login details? 
 
 HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 22 
