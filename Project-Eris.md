@@ -103,3 +103,103 @@
 <li>OTG cables can't be used until after Project Eris installs</li>
 <li>Not every USB Flashdrive or Micro SD Adapter works. This is due to the front ports only providing around 100mA. If the USB or Micro SD doesn't work try with another. Micro SD Adapter seem to require less among the two.</li>
 </ul>
+
+# Project Eris Boot Menu
+
+### Settings
+
+<ul>
+<li>Press <code>L1</code> in the Boot Menu to enter Project Eris Settings menu</li>
+</ul>
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Options</th>
+<th align="left">Information</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Enable Logging</td>
+<td align="left">Enables log files in <code>logs\</code>
+</td>
+</tr>
+<tr>
+<td align="left">Clear Logs on Boot</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Force System Redump</td>
+<td align="left">Forces backup process</td>
+</tr>
+<tr>
+<td align="left">Link Internal &amp; USB Games</td>
+<td align="left">Shows both Internal &amp; External Games in the Stock UI</td>
+</tr>
+<tr>
+<td align="left">Display Games in Alphabetical Order</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Launch Games in RA from Stock UI</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Generate RA Playlist for Internal Games</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Generate RA Playlist for USB Games</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Network Support</td>
+<td align="left">Enables WiFi</td>
+</tr>
+<tr>
+<td align="left">Bluetooth Support</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Display RA Loading Screen</td>
+<td align="left">Launching Stock UI w/RA shows a loading screen</td>
+</tr>
+<tr>
+<td align="left">Display Project Eris Splay Screen</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Interrupt Sony Boot Animation</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Disable Health Warning</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Display App Launchers in Carousel</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Selected Theme</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Custom Theme Music</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Load Random Theme</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Boot Menu Music</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Enable Write Access to GAADATA</td>
+<td align="left"></td>
+</tr>
+</tbody>
+</table>
