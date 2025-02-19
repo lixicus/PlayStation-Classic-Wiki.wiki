@@ -1,4 +1,4 @@
-# USing a HDD
+# Using a HDD
 
 PSC suports up to 2TB external HDD for storage. The PSC does NOT support all manufacturers' hdds, so use Western Digital drives. Format as MBR/EXFat & connect via OTG with a sufficiently capable power brick. Unfortunately, GPT/NTFS formats are NOT supported by the PSC. If you buy a new drive, you'll need to format it as WD uses the GPT format, stock won't be recognized.
 
