@@ -256,3 +256,28 @@
 </tr>
 </tbody>
 </table>
+
+# How to scan roms folder
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Step</th>
+<th align="center">Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Click File &gt; Scan <code>roms</code> folder &gt; RetroArch roms</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/scan1.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">Click accept for each rom</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/scan2.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">Generate Database &gt; Generate</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/scan3.png" alt=""></td>
+</tr>
+</tbody>
+</table>
