@@ -2,6 +2,9 @@
 
 # Configs
 
+## Remove RA Splashscreen
+Go in retroarch/retroboot/retroboot.cfg open it in notepad++ you will see options to turn off splashcreen
+
 ##  Make carrousel save state work with retroarch
 In Retroarch open Retroarch > Settings > Saving > Disable Save State Compression > Save config.
 
