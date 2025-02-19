@@ -11,3 +11,6 @@ CHD is a compressed file format. It can be used for various emulators and is qui
 [CHDMan Download](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Extra/chdman.zip)
 > <p>CUE/GDI/ISO to CHD (Standard)</p>
     for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd"
+If for some reason you're getting a performance hit using chd try this instead:
+>CUE/GDI/ISO to CHD (disabled LZMA)
+    for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd" -c cdzl,cdfl
