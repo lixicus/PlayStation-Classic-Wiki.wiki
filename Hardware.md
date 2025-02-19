@@ -1,0 +1,94 @@
+# OTG Cables
+
+<ul>
+<li>OTB cables only work after installing kernel</li>
+<li>This is a small list of OTG cables that work. This should give you an idea on what to look for in a OTG cable</li>
+</ul>
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Working</th>
+<th align="left">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><a href="https://www.amazon.com/Chromecast-Ethernet-Adapter-Micro-RJ45/dp/B07BDJN76M/" rel="nofollow">Chromecast Ethernet Adapter</a></td>
+<td align="left">Includes Ethernet Adapter</td>
+</tr>
+<tr>
+<td align="left"><a href="https://www.amazon.com/SUYAMA-Adapter-All-New-Nintendo-Playstation/dp/B07VVNNQ8Q/" rel="nofollow">HUB OTG 1</a></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><a href="https://www.amazon.co.uk/SUYAMA-Adapter-All-New-Nintendo-PlayStation/dp/B07Z4RHJ2D" rel="nofollow">HUB OTG 2 UK</a></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><a href="https://www.amazon.com/gp/product/B00LTHBCNM" rel="nofollow">Octopus 1</a></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><a href="https://www.amazon.co.uk/SAMTECH-Multi-function-Adapter-Connector-Smartphone-Black/dp/B00TZZM5UY" rel="nofollow">Octopus 2 UK</a></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><a href="https://www.ebay.com/itm/224981826889" rel="nofollow">Y Adapter 1</a></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><a href="https://www.amazon.com/gp/product/B07FY9Z9GD" rel="nofollow">Y Adapter 2</a></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><a href="https://www.amazon.com/gp/product/B00JCZ2FQQ" rel="nofollow">Y Adapter 3</a></td>
+<td align="left"></td>
+</tr>
+</tbody>
+</table>
+
+# Wifi
+
+<ul>
+<li>Always insert your Wifi adapter into an OTG or externally powered USB hub</li>
+<li>Drivers can be placed in <code>project_eris\etc\project_eris\SUP\modules</code>
+</li>
+<li>Edit and include the name of the module in <code>project_eris\etc\project_eris\CFG\modules_to_load</code> to add your module</li>
+<li>Firmware needs to be placed in <code>project_eris\network\lib\firmware</code>
+</li>
+</ul>
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Working</th>
+<th align="left">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">MT7601U</td>
+<td align="left">Requires <a href="https://drive.google.com/drive/folders/11KGGd-qUwgZXwzrYyuI98rTB_6SqMZqa" rel="nofollow">driver</a> and <a href="http://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git/plain/mt7601u.bin" rel="nofollow">firmware</a>
+</td>
+</tr>
+<tr>
+<td align="left">R8152</td>
+<td align="left">Requires <a href="https://drive.google.com/drive/folders/11KGGd-qUwgZXwzrYyuI98rTB_6SqMZqa" rel="nofollow">driver</a>
+</td>
+</tr>
+<tr>
+<td align="left">RTL8188EU</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">RTL8188FTV (RTL8188FU chip)</td>
+<td align="left">Requires <a href="https://drive.google.com/drive/folders/11KGGd-qUwgZXwzrYyuI98rTB_6SqMZqa" rel="nofollow">driver</a>
+</td>
+</tr>
+<tr>
+<td align="left"><a href="https://www.amazon.com/wifi-adapter-usb-pc-network/dp/B008IFXQFU" rel="nofollow">TL-WN725N</a></td>
+<td align="left"></td>
+</tr>
+</tbody>
+</table>
