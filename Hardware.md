@@ -92,3 +92,17 @@
 </tr>
 </tbody>
 </table>
+
+# Fix for Cannot connect to wpa supplicant
+
+Create a ssid.cfg file
+
+First line SSID Second line password.
+
+Example:
+    MicrowaveToasterSSID
+    MicrowavedBananasPassword
+
+Save file in <code>project_eris\etc\project_eris\CFG\</code>
+
+Confirm if WiFi is working by loading RetroArch and checking Network Information
