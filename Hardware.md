@@ -160,19 +160,19 @@ You'll have to find the MAC of your controller and replace the one in the exampl
 
 Like :
 
-  # For wired adapters
-  udhcpc -R -n -p "/var/run/udhcpc.eth0.pid" -i eth0 &
-  # For wireless adapters
-  udhcpc -R -x hostname:"${HOSTNAME}" -t 10 -n -p "/var/run/udhcpc.wlan0.pid" -i wlan0 &
+For wired adapters
+    udhcpc -R -n -p "/var/run/udhcpc.eth0.pid" -i eth0 &
+For wireless adapters
+    udhcpc -R -x hostname:"${HOSTNAME}" -t 10 -n -p "/var/run/udhcpc.wlan0.pid" -i wlan0 &
 }
 
 
 Becomes : 
 
-  # For wired adapters
-  udhcpc -R -n -p "/var/run/udhcpc.eth0.pid" -i eth0 &
-  # For wireless adapters
-  udhcpc -R -x hostname:"${HOSTNAME}" -t 10 -n -p "/var/run/udhcpc.wlan0.pid" -i wlan0 &
+For wired adapters
+    udhcpc -R -n -p "/var/run/udhcpc.eth0.pid" -i eth0 &
+For wireless adapters
+    udhcpc -R -x hostname:"${HOSTNAME}" -t 10 -n -p "/var/run/udhcpc.wlan0.pid" -i wlan0 &
 unpair_pair_controller
 }
 
