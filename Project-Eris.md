@@ -39,6 +39,42 @@
 </tbody>
 </table>
 
+<ol>
+<li>
+<p>Insert USB/MicroSD adapter into your computer</p>
+</li>
+<li>
+<p>Open MiniTool Partition Wizard</p>
+</li>
+<li>
+<p>Locate the USB/MicroSD adapter &gt; Right Click the USB/MicroSD adapter &gt; Delete All Partitions</p>
+</li>
+<li>
+<p>Right Click the empty partition &gt; Select Create &gt; Name the Partition Label <code>SONY</code> all caps &gt; Change File System to FAT32 &gt; Click ok and then Apply</p>
+</li>
+<li>
+<p>Extract Project Eris zip contents to the newly formatted USB/MicroSD adapter</p>
+</li>
+<li>
+<p>Plug the USB/MicroSD adapter into the PlayStation Classic console &gt; Turn on console &gt; Let it install Project Eris</p>
+</li>
+<li>
+<p>After install make sure your PlayStation Classic console is off and eject the USB/MicroSD adapter &gt; Insert the USB/MicroSD adapter &gt; Copy/backup the files/folders from the USB/MicroSD adapter onto your computer (these will be needed in step 9)</p>
+</li>
+<li>
+<p>Open MiniTool Partition Wizard and follow steps 3~4 again but choose NTFS or exFat for the File System</p>
+</li>
+<li>
+<p>Copy back the file/folders from step 7 onto the USB/MicroSD adapter</p>
+</li>
+<li>
+<p>Insert USB/MicroSD adapter into the PlayStation Classic console, power on, enjoy!</p>
+</li>
+<li>
+<p>It's highly recommended to plug your Project Eris USB/MicroSD adapter into an OTG cable after install to prevent USB corruption and power related issues</p>
+</li>
+</ol>
+
 <table role="table">
 <thead>
 <tr>
