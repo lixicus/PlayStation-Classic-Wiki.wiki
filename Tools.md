@@ -17,7 +17,7 @@ If for some reason you're getting a performance hit using chd try this instead:
 > <p>CUE/GDI/ISO to CHD (disabled LZMA)</p>
     for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd" -c cdzl,cdfl
 
-# NamDHC
+# namDHC
 
 [namDHC](https://github.com/umageddon/namDHC) is a chdman frontend. Great for those that want a user interface to convert their disc games to chd format.
 
