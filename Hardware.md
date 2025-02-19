@@ -107,3 +107,25 @@ Example:
 Save file in <code>project_eris\etc\project_eris\CFG\ </code>
 
 Confirm if WiFi is working by loading RetroArch and checking Network Information
+
+# USB Drive Fix
+
+Using [MiniTool Partition Wizard 11](https://www.partitionwizard.com/download/v11/pw11-free.exe).
+
+Deleted the partition and re-created it. This also allows you to format the drive to the format of your liking. Like FAT32 because or if you have BleemSync 1.0 then you can try exFAT or NTFS.
+
+Steps:
+
+Open MiniTool Partition Wizard 11.
+
+Find and select your drive in the window.
+
+Right-click and select "Delete".
+
+Right-click again and select "Create".
+
+Select the file system: choose your file system first(blanks out the name of the drive if you do this after naming it), name the drive "SONY" and choose 32KB for cluster size, press OK.
+
+On the main window: Select "Apply" at the top left corner, press OK and wait for it finish successfully.
+
+After that add all of the BleemSync/Project Eris/Autobleem files.
