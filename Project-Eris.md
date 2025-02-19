@@ -9,11 +9,11 @@
 </thead>
 <tbody>
 <tr>
-<td align="left">PlayStation Classic console</td>
+<td align="left">PlayStation Classic Console</td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">5v 2a power supply</td>
+<td align="left">5v 2a Power Supply</td>
 <td align="left">Make sure its not a quick/fast charger</td>
 </tr>
 <tr>
