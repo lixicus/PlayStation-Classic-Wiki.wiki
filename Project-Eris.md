@@ -219,3 +219,40 @@
 
     MicrowaveToasterSSID
     MicrowavedBananasPassword
+
+# Project Eris Desktop App
+
+<ul>
+<li><a href="https://modmyclassic.com/?download=1&amp;kccpid=5532&amp;kcccount=https://classicmodscloud.com/project_eris/ProjectErisDesktopUI1.0.0.zip" rel="nofollow">Download</a></li>
+</ul>
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Step</th>
+<th align="center">Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Click new game</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/addgame1.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">Drag and drop your PS1 .bin/.cue/.iso/.img/.chd/.pbp rom into the filelist box</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/addgame2.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">Click <code>Edit Game &amp; Boxart</code> &gt; Search game &gt; Use the transfer info/cover buttons</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/addgame3.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">Click all <code>Auto Rename</code> buttons &gt; If using .bin/.cue click Edit cue file(s) &gt; Auto</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/addgame4.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">Generate Database &gt; Generate</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/addgame5.png" alt=""></td>
+</tr>
+</tbody>
+</table>
