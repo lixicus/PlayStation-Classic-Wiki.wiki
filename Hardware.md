@@ -58,7 +58,7 @@ The most popular version of this is probably to use a powered USB hub.
 
 PSC suports up to 2TB external HDD for storage. But the PSC does NOT support all manufacturers' hdds, so use Western Digital drives. Format as MBR/EXFat & connect via OTG with a sufficiently capable power brick. Unfortunately, GPT/NTFS formats are NOT supported by the PSC. If you buy a new drive, you'll need to format it as WD uses the GPT format, stock won't be recognized.
 
-# OTG Cables
+# Using OTG Cables
 
 Once smartphones became more widespread. It
 allows you to use the rear microUSB port on the system as sort of a 3rd
