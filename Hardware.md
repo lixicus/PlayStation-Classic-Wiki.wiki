@@ -180,6 +180,16 @@ For wireless adapters
     unpair_pair_controller
     }
 
+# 8bitdo Wireless Dongle Mod
+
+DON'T update the firmware on the USB adapter. If you have, just use the tool 8bitdo tool to downgrade it to the oldest firmware. You can use either the brown adapter or the grey one.
+
+Press O + Start to turn on the controller (MacOS mode)
+
+Enable pairing on the USB Adapter
+
+Once paired, hold Select + Right for 3 seconds until the adapter flashes
+
 # PSC Schematic
 
 ![Playstation_Classic_Schematic_by_bakueikozo](https://github.com/user-attachments/assets/a36304f1-e593-4717-871c-5ff5d8df172f)
