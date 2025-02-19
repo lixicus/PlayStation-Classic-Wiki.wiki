@@ -320,3 +320,17 @@
 <li>They must be in <code>.bin/.cue</code>, <code>.pbp</code>, <code>.img</code>, or <code>.iso</code> format</li>
 <li>No sub folders</li>
 </ul>
+
+# How to add games via FTP
+
+Using a FTP program as [WinSCP](https://winscp.net/eng/download.php) to login in Project Eris.
+
+What are the default Project Eris SSH login details? 
+
+HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 22 
+
+What are the FTP login details? 
+HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 21
+
+What are the Telnet login details?
+HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 23
