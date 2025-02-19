@@ -60,6 +60,21 @@ PSC suports up to 2TB external HDD for storage. The PSC does NOT support all man
 
 # OTG Cables
 
+Once smartphones became more widespread. It
+allows you to use the rear microUSB port on the system as sort of a 3rd
+USB port. In order to do this, you need a special Y adapter that will let
+you plug in your USB drive as well as a power cable to power the
+system and the drive at the same time. BleemSync's installer is
+currently the only way to get this feature active, though I believe once
+the install is done, AutoBleem and RetroBoot will work with a correctly
+prepared drive. You can read more about OTG at BleemSync's release
+page.
+Out of the two options, I would probably recommend OTG if you care
+about aesthetics. The major con with OTG is you have to somehow get
+the payload installed, which you uh, need a USB drive working on the
+front port reliably. So you'll probably need a hub for the initial install
+anyway.
+
 <ul>
 <li>OTB cables only work after installing kernel</li>
 <li>This is a small list of OTG cables that work. This should give you an idea on what to look for in a OTG cable</li>
