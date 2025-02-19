@@ -281,3 +281,35 @@
 </tr>
 </tbody>
 </table>
+
+# How to scan transfer folder
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Step</th>
+<th align="center">Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Place your PS1 .bin/.cue/.iso/.img/.pbp roms into the transfer folder</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/transfer1.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">Click File &gt; Scan <code>transfer</code> folder</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/transfer2.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">Generate Database &gt; Generate</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/addgame5.png" alt=""></td>
+</tr>
+</tbody>
+</table>
+
+<ul>
+<li>If you get <code>Unhandled exception...</code> error use Compcoms Experimental build.</li>
+<li>
+<a href="https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Files/projectErisUI_experimental_test.zip" rel="nofollow">Download</a> &gt; Replace exe</li>
+</ul>
+
