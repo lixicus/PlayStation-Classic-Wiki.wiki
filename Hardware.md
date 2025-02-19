@@ -129,3 +129,21 @@ Select the file system: choose your file system first(blanks out the name of the
 On the main window: Select "Apply" at the top left corner, press OK and wait for it finish successfully.
 
 After that add all of the BleemSync/Project Eris/Autobleem files.
+
+# Bluetooth Tutorial
+
+Prep Work
+
+You must make sure that you boot into Project Eris and enable the Bluetooth option in the boot menu settings screen.
+
+Ensure you connect your Bluetooth adapter AND your Project ERIS Drive to your consoles front ports.
+
+If you have a Wifi Adapter, you can ignore the above step and plug your Bluetooth adapter into your OTG/USB HUB along with your Wifi, ensure your Wifi is configured, and copy the IP address on the Project ERIS wireless menu.
+
+You need to make sure you have PuTTY or another program that can launch it, like WinSCP.
+
+Instructions
+
+Connect your Console to your PC with a USB to micro USB cable capable of data transfer, such as the one that came with the console. Open your SSH software like PuTTY, and connect to your console using the settings listed on the main Project ERIS page.
+
+If you use OTG and Wifi, you can leave your set up as it is, and substitute the IP address for the one you noted from the Wireless menu from your console earlier. You should see the Project ERIS logo in PuTTY when connected to the console.
