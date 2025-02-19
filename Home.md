@@ -1,1 +1,1 @@
-Welcome to the PlayStation-Classic-Wiki wiki!
+Welcome to the PlayStation-Classic-Wiki !
