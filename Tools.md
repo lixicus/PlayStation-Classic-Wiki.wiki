@@ -12,5 +12,5 @@ CHD is a compressed file format. It can be used for various emulators and is qui
 > <p>CUE/GDI/ISO to CHD (Standard)</p>
     for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd"
 If for some reason you're getting a performance hit using chd try this instead:
->CUE/GDI/ISO to CHD (disabled LZMA)
+> <p>CUE/GDI/ISO to CHD (disabled LZMA)</p>
     for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd" -c cdzl,cdfl
