@@ -325,17 +325,18 @@
 
 Using a FTP program such as [WinSCP](https://winscp.net/eng/download.php) to SSH in Project Eris.
 
-What are the default Project Eris SSH login details? 
-
 For starters you need to connect to the wifi via dongle and look into wifi settings for the IP of PSC
 
 Example:
 > 169.254.215.100
+What are the default Project Eris SSH login details? 
 
 HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 22 
 
 What are the FTP login details? 
+
 HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 21
 
 What are the Telnet login details?
+
 HOST:169.254.215.100 USERNAME: root PASSWORD: Not Required PORT: 23
