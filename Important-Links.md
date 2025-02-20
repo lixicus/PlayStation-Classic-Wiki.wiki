@@ -39,6 +39,8 @@
 
 # Game Compatibility Lists
 
+## WARNING ! Lists may not be up to date for post 2019 data on updated new Retroarch Cores.
+
 [Problematic Games List](https://docs.google.com/spreadsheets/d/1m04jKbd47VzOCNj6_Bre55RFmZFUg6SvCVFQPFqxfB0/edit?gid=0#gid=0)
 
 [BleemSync Games List](https://docs.google.com/spreadsheets/d/1ixwwIRb83YAFRnBlG24jmsgYwY0H_QRYRLt4jjAyEeM/edit?gid=684007376#gid=684007376)
