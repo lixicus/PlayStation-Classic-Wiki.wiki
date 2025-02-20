@@ -10,4 +10,4 @@
 
 # Playstation Classic Mini root Shell 
 
-[root Shell](https://gist.github.com/yifanlu/3e815170efd78ab6e75ef2da8ba8c792)
+[PlayStation Classic root shell through UART serial](https://gist.github.com/yifanlu/3e815170efd78ab6e75ef2da8ba8c792)
