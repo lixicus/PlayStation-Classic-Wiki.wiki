@@ -52,13 +52,13 @@
 
 <ol>
 <li>
-<p>Open <code>project_eris\opt\emulationstation\.emulationstation\es_systems.cfg</code> with a notepad editor</p>
+<p>Open <code> \project_eris\opt\emulationstation\.emulationstation\es_systems.cfg </code> with a notepad editor.</p>
 </li>
 <li>
-<p>CTRL+F <code>n64</code></p>
+<p><code> CTRL+F </code> <code> n64 </code></p>
 </li>
 <li>
-<p>Switch <code>&lt;command&gt;es_launch_ra parallel_n64_libretro.so %ROM%&lt;/command&gt;</code> to one of these choices:</p>
+<p>Switch <code> &lt;command&gt;es_launch_ra parallel_n64_libretro.so %ROM%&lt;/command&gt; </code> to one of these choices:</p>
 </li>
 </ol>
 
