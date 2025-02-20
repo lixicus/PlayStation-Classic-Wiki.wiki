@@ -572,8 +572,8 @@ First line SSID Second line password.
 
 Example:
 
-    MicrowaveToasterSSID
-    MicrowavedBananasPassword
+<code>MicrowaveToasterSSID
+      MicrowavedBananasPassword </code>
 
 Save file in 
 
