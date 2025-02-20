@@ -654,7 +654,7 @@ Then you will be in xinput mode so your controller will work like an standard xb
 
 # PSC Schematic
 
-![Playstation_Classic_Schematic_by_bakueikozo](https://github.com/user-attachments/assets/a36304f1-e593-4717-871c-5ff5d8df172f)
+![Playstation Classic Schematic](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Images/Playstation_Classic_Schematic_by_bakueikozo.png)
 
 # Disabling the front usb ports current limiter
 
