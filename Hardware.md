@@ -1,4 +1,4 @@
-# Using a USB Drive
+# Using a USB Flash Drive
 
 Sony imposed a hardware limitation on the front ports of the PSC. They
 put a chip on the 5v USB power rail (a TPS2553) which controls how
@@ -54,7 +54,7 @@ We can disable the current limiter circuit for the USB ports
 Supplying enough current through other means
 The most popular version of this is probably to use a powered USB hub.
 
-# USB Sticks Compatibility List
+# USB Flash Drive Compatibility List
 
 Most  USB 3.0 flash drives work well with a powered USB hub, as their main  problem is that they need more power that the PSC USB ports can deliver.  Please be advised that mileage may vary due to a write current requirement.
 
