@@ -50,6 +50,8 @@ https://www.youtube.com/@Madlittlepixel/search?query=playstation%20classic
 
 https://www.youtube.com/watch?v=PT6viXtCBg0
 
+https://youtu.be/fIx7gas-bjs?list=PLARvh3F8-AW_vrmJbfuewKyE9N2ltjpUh
+
 # Game Compat Lists
 
 ## WARNING ! Lists may not be up to date for post 2019 data on updated new Retroarch Cores.
