@@ -366,6 +366,8 @@ Copy all your `required` files to:
 
     `USB:/project_eris/etc/project_eris/SUP/launchers/'example_folder'/`
 
-# Mods
+# Mods & Ports
 
 [Mods and Ports](https://modmyclassic.com/project-eris-mods/)
+
+[Ports](https://gitlab.com/modmyclassic/ports)
