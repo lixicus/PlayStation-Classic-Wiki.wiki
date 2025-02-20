@@ -564,7 +564,7 @@ anyway.
 </tbody>
 </table>
 
-# Fix for Cannot connect to wpa supplicant
+# Fix Cannot Connect to WPA Supplicant
 
 Create a ssid.cfg file
 
@@ -575,7 +575,9 @@ Example:
     MicrowaveToasterSSID
     MicrowavedBananasPassword
 
-Save file in <code>project_eris\etc\project_eris\CFG\ </code>
+Save file in 
+
+    project_eris\etc\project_eris\CFG\
 
 Confirm if WiFi is working by loading RetroArch and checking Network Information
 
