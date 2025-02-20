@@ -67,9 +67,7 @@ Sony released some (most? all?) of their software to be compliant with the GPL.
 *     weston
 *     xkeyboard-config
 
-# Official Games 20
-
-Official Games (20)
+# Official Games (20)
 
 * Battle Arena Toshinden
 * Cool Boarders 2
