@@ -1,23 +1,23 @@
 # Cores
 
 ## How to add Cores to Retroarch
-Copy the core files on the USB Drive in 
+Unzip AllCores.zip file or move individual core files by copying the core files on the USB Drive in 
 
     \project_eris\opt\retroarch\config\retroarch\cores
 
 # Configs
 
-## Remove RA Splashscreen
-Go in retroarch/retroboot/retroboot.cfg open it in notepad++ you will see options to turn off splashcreen
+## How to Remove RetroArch's Splashscreen
+Go in your usb drive in <code>retroarch/retroboot/retroboot.cfg </code> and open it in notepad++ where you will see options to turn off the splashcreen.
 
-##  Make carrousel save state work with retroarch
-In Retroarch open Retroarch > Settings > Saving > Disable Save State Compression > Save config.
+##  How to make SONY's UI carrousel save state work with retroarch
+While in Retroarch open Retroarch > Settings > Saving > Disable Save State Compression > Save config.
 
-Then RetroArch Main Menu > Configuration File > Save Current Configuration.
+Then in the RetroArch Main Menu > Configuration File > Save Current Configuration.
 
 ## How to setup and add CRT Shaders
 
-Extract zips to RetroArch shaders folder 
+Extract the shader zips to RetroArch shaders folder 
 (project_eris\opt\retroarch\config\retroarch\shaders\) 
 
 https://buildbot.libretro.com/assets/frontend/
