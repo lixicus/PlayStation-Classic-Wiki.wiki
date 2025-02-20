@@ -52,3 +52,44 @@ If for some reason you're getting a performance hit using chd try this instead:
 </tr>
 </tbody>
 </table>
+
+## ScraperUi Tutorial
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Step</th>
+<th align="center">Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">#1 Login into your account or select I don't have an account &gt; Next</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/1skraper.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">#2 Select Generic Emulation &gt; Next</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/2skraper.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">#3 Click the folder icon and locate your <code>roms\</code> folder on your usb adapter &gt; Next</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/3skraper.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">#4 Click Next on the media setup wizard</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/4skraper.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">#5 Click the <code>Media</code> tab &gt; Press the minus bottom to remove one of the medias &gt; Switch the remaining media type to <code>Image</code> and <code>Box2D</code> &gt; Make sure <code>Link from node none</code> is set to on in the Gamelist link section</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/5skraper.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">#6 Click the <code>Game List</code> tab and click the arrow in the gamelist type field till its on emulationstation gamelist.xml</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/6skraper.png" alt=""></td>
+</tr>
+<tr>
+<td align="left">#7 (Not recommended) If you want faster scraping you can have it set to match by filename only.</td>
+<td align="center"><img src="https://github.com/Jetup13/PlayStation-Classic-Wiki/raw/main/Images/7skraper.png" alt=""></td>
+</tr>
+</tbody>
+</table>
