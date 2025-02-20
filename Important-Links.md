@@ -4,6 +4,8 @@
 # Wiki Pages
 
 [Playstation Classic Mini modmyclassic Wiki](https://modmyclassic.com/wiki/index.php?title=PlayStation_Classic)
+[Playstation Classic Mini Wikipedia Wiki](https://en.wikipedia.org/wiki/PlayStation_Classic)
+[Playstation Classic Mini Fandom Wiki](https://playstation.fandom.com/wiki/PlayStation_Classic)
 
 # Mods Pages
 
