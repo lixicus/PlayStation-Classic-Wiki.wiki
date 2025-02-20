@@ -461,6 +461,8 @@ the payload installed, which you uh, need a USB drive working on the
 front port reliably. So you'll probably need a hub for the initial install
 anyway.
 
+In my testings the [SUYAMA](https://www.amazon.co.uk/SUYAMA-Adapter-All-New-Nintendo-PlayStation/dp/B07Z4RHJ2D) OTG Hub is the best quality !
+
 <ul>
 <li>OTB cables only work after installing kernel</li>
 <li>This is a small list of OTG cables that work. This should give you an idea on what to look for in a OTG cable</li>
