@@ -61,3 +61,21 @@
 <p>Switch <code>&lt;command&gt;es_launch_ra parallel_n64_libretro.so %ROM%&lt;/command&gt;</code> to one of these choices:</p>
 </li>
 </ol>
+
+<table role="table">
+<thead>
+<tr>
+<th align="left"><a href="https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Files/km_glupen64_libretro.zip" rel="nofollow">Glupen64 core</a></th>
+<th align="left">Mupen64plus Next</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><code>&lt;command&gt;es_launch_ra km_glupen64_libretro.so %ROM%&lt;/command&gt;</code></td>
+<td align="left"><code>&lt;command&gt;es_launch_ra mupen64plus_next_libretro.so %ROM%&lt;/command&gt;</code></td>
+</tr>
+</tbody>
+</table>
+<ol start="4">
+<li>Save file</li>
+</ol>
