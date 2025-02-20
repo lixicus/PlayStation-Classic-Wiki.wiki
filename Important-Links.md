@@ -10,6 +10,8 @@
 
 [AutoBleem](https://github.com/AKA-Axanar/AutoBleem)
 
+[RetroBoot](https://www.reddit.com/r/PlaystationClassic/comments/ikhv3v/retroboot_12_the_lightweight_alternative/)
+
 # Playstation Classic Mini root Shell 
 
 [PlayStation Classic root shell through UART serial](https://gist.github.com/yifanlu/3e815170efd78ab6e75ef2da8ba8c792)
