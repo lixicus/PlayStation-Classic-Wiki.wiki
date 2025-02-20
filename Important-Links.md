@@ -38,6 +38,18 @@
 
 [AutoBleem](https://discord.com/invite/AHUS3RM)
 
+# YouTube Channels
+
+https://www.youtube.com/@TritonusRaven/search?query=playstation%20classic
+
+https://www.youtube.com/@Restalgia/search?query=playstation%20classic
+
+https://www.youtube.com/@WickedGamerCollector/search?query=playstation%20classic
+
+https://www.youtube.com/@Madlittlepixel/search?query=playstation%20classic
+
+https://www.youtube.com/watch?v=PT6viXtCBg0
+
 # Game Compat Lists
 
 ## WARNING ! Lists may not be up to date for post 2019 data on updated new Retroarch Cores.
