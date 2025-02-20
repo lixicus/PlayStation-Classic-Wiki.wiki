@@ -1,11 +1,11 @@
-# Official Site
+# Official SONY Page
 [SONY](https://www.playstation.com/en-us/explore/playstation-classic/)
 
-# Wikis
+# Wiki Pages
 
 [Playstation Classic Mini modmyclassic Wiki](https://modmyclassic.com/wiki/index.php?title=PlayStation_Classic)
 
-# Mods
+# Mods Pages
 
 [BleemSync](https://modmyclassic.com/bleemsync/)
 
@@ -15,11 +15,11 @@
 
 [RetroBoot](https://www.reddit.com/r/PlaystationClassic/comments/ikhv3v/retroboot_12_the_lightweight_alternative/)
 
-# Playstation Classic Mini root Shell 
+# Playstation Classic Mini root Shell Page
 
 [PlayStation Classic root shell through UART serial](https://gist.github.com/yifanlu/3e815170efd78ab6e75ef2da8ba8c792)
 
-# Reddit
+# Reddit Pages
 
 [r/PlaystationClassic](https://www.reddit.com/r/PlaystationClassic/)
 
