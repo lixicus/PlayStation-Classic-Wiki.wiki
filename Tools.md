@@ -96,3 +96,11 @@ If for some reason you're getting a performance hit using chd try this instead:
 </tr>
 </tbody>
 </table>
+
+# Hasoon2000’s PSC Toolkit
+
+[PSCToolkit](https://mega.nz/folder/BRFHGQgC#rpQdDBfKZpvgmsnENsm-vQ) is to help those who have somehow corrupted their PSC or those that want to revert back to the stock firmware, there is now an easier way to do it by minimizing the tech jargon or learning to use Google’s FASTBOOT system.
+
+Now, 1st and foremost, the PSCToolkit folder MUST be placed in the root of C:\ Drive. If it is not, this program will not work. You will need a copy of your LBOOT.EPB and/or LRECOVERY.EPB for this to work. If you don't have a copy, you can probably find one online or borrow your friend's files. I was able to restore someone's PSC with my files and re-mod it again with no issues.
+
+Hypothetically speaking, you can flash other kernels (Like Autobleem, etc) using this process. However, I never tested it nor have I inspected the inner kernel files, so do this at your own risk. To that note, everything is at your own risk. There's a chance of bricking your system if not done right, power loss, etc and I'm not responsible for anything that happens! 
