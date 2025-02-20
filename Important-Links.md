@@ -5,3 +5,9 @@
 # Mods
 
 [Project Eris](https://modmyclassic.com/project-eris/)
+
+[AutoBleem](https://github.com/AKA-Axanar/AutoBleem)
+
+# Playstation Classic Mini root Shell 
+
+[root Shell](https://gist.github.com/yifanlu/3e815170efd78ab6e75ef2da8ba8c792)
