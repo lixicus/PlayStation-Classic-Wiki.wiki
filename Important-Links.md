@@ -35,4 +35,4 @@
 
 [Problematic Games List](https://docs.google.com/spreadsheets/d/1m04jKbd47VzOCNj6_Bre55RFmZFUg6SvCVFQPFqxfB0/edit?gid=0#gid=0)
 
-[BleemSync Game List](https://docs.google.com/spreadsheets/d/1ixwwIRb83YAFRnBlG24jmsgYwY0H_QRYRLt4jjAyEeM/edit?gid=684007376#gid=684007376)
+[BleemSync Games List](https://docs.google.com/spreadsheets/d/1ixwwIRb83YAFRnBlG24jmsgYwY0H_QRYRLt4jjAyEeM/edit?gid=684007376#gid=684007376)
