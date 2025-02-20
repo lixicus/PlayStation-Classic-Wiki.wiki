@@ -518,8 +518,15 @@ anyway.
     project_eris\etc\project_eris\SUP\modules
 
 </li>
-<li>Edit and include the name of the module in <code>project_eris\etc\project_eris\CFG\modules_to_load</code> to add your module</li>
-<li>Firmware needs to be placed in <code>project_eris\network\lib\firmware</code>
+<li>Edit and include the name of the module in
+
+    project_eris\etc\project_eris\CFG\modules_to_load 
+
+ to add your module</li>
+<li>Firmware needs to be placed in 
+
+    project_eris\network\lib\firmware
+
 </li>
 </ul>
 
