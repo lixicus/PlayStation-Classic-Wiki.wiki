@@ -66,3 +66,28 @@ Sony released some (most? all?) of their software to be compliant with the GPL.
 *     wayland
 *     weston
 *     xkeyboard-config
+
+# Official Games 20
+
+Official Games (20)
+
+* Battle Arena Toshinden
+* Cool Boarders 2
+* Destruction Derby
+* Final Fantasy VII
+* Grand Theft Auto
+* Intelligent Qube
+* Jumping Flash!
+* Metal Gear Solid
+* Mr. Driller
+* Oddworld: Abe's Oddysee
+* Rayman
+* Resident Evil Director's Cut
+* Revelations: Persona
+* Ridge Racer Type 4
+* Super Puzzle Fighter II Turbo
+* Syphon Filter
+* Tekken 3
+* Tom Clancy's Rainbow Six
+* Twisted Metal
+* Wild Arms
