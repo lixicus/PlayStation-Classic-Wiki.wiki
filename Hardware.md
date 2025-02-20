@@ -637,7 +637,7 @@ For wireless adapters
     unpair_pair_controller
     }
 
-# 8bitdo dongle Wireless Fix
+# 8bitdo dongle. How to fix Wireless issues.
 
 DON'T update the firmware on the USB adapter. If you have, just use the tool 8bitdo tool to downgrade it to the oldest firmware. You can use either the brown adapter or the grey one.
 
@@ -647,7 +647,7 @@ Enable pairing on the USB Adapter
 
 Once paired, hold Select + Right for 3 seconds until the adapter flashes
 
-# How to enable vibrations on PS4 controller with 8bitdo dongle
+# 8bitdo dongle. How to enable vibrations on PS4 controller.
 
 Enter RetroArch and hold SELECT and UP for 3 seconds.
 Then you will be in xinput mode so your controller will work like an standard xbox pad with rumble.
