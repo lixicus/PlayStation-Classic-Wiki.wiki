@@ -27,9 +27,9 @@
 
 # Discord Pages
 
-https://discord.com/invite/8gygsrw
+[modmyclassic](https://discord.com/invite/8gygsrw)
 
-https://discord.com/invite/AHUS3RM
+[AutoBleem](https://discord.com/invite/AHUS3RM)
 
 # Game Compatibility Lists
 
