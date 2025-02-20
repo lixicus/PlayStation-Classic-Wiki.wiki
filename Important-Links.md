@@ -42,3 +42,5 @@
 [Problematic Games List](https://docs.google.com/spreadsheets/d/1m04jKbd47VzOCNj6_Bre55RFmZFUg6SvCVFQPFqxfB0/edit?gid=0#gid=0)
 
 [BleemSync Games List](https://docs.google.com/spreadsheets/d/1ixwwIRb83YAFRnBlG24jmsgYwY0H_QRYRLt4jjAyEeM/edit?gid=684007376#gid=684007376)
+
+[PCSX ReARMed Games List](https://docs.google.com/spreadsheets/d/1-n_-Ai56h3PmzxP-77ZK1sdjOLKRe1d4faJHFhIV5QI/edit?hl=en&hl=en&gid=0#gid=0)
