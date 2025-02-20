@@ -352,6 +352,10 @@ Copy the theme files on the USB in the root THEME folder.
 
     \project_eris\theme\
 
+# Project Eris Themes
+
+[Custom Themes](https://modmyclassic.com/wiki/index.php?title=PlayStation_Classic#Themes)
+
 # How to add and modify Custom Mods
 
 Install:
