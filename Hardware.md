@@ -54,6 +54,388 @@ We can disable the current limiter circuit for the USB ports
 Supplying enough current through other means
 The most popular version of this is probably to use a powered USB hub.
 
+# USB Sticks Compatibility List
+
+<table class="wikitable sortable -mw collapsible jquery-tablesorter mw-collapsible">
+<caption>
+<span class="mw-collapsible-toggle mw-collapsible-toggle-default mw-collapsible-toggle-expanded" role="button" tabindex="0"><a class="mw-collapsible-text">Collapse</a></span></caption>
+<thead><tr style="">
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Drive
+</th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Size
+</th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">USB Ver.
+</th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Powered Hub?
+</th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Notes
+</th></tr></thead><tbody>
+<tr style="">
+<td><i>Shintaro Rotating Pocket Disk USB flash drive 32 GB USB 2.0</i>
+</td>
+<td>32GB
+</td>
+<td>2.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Lexar JumpDrive  S75 128GB USB 3.0 LJDS75-128ABNL</i>
+</td>
+<td>128GB
+</td>
+<td>3.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Patriot SLATE 128GB (PSF128GLSS3USB)</i>
+</td>
+<td>128GB
+</td>
+<td>3.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>PNY Retract USB 3.0 </i>
+</td>
+<td>0GB
+</td>
+<td>3.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Samsung 128GB USB 3.0 Flash Drive Fit (MUF-128BB/AM)</i>
+</td>
+<td>128GB
+</td>
+<td>3.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Micro SDXC UHS-I</i>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>SanDisk 128GB Ultra Fit USB 3.1 Flash Drive - SDCZ430-128G-G46</i>
+</td>
+<td>128GB
+</td>
+<td>3.1
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>SanDisk Ultra Micro SD XC1</i>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Cruzer Blade 128GB USB 2.0 Flash Drive SDCZ50-128G-B35</i>
+</td>
+<td>128GB
+</td>
+<td>2.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Samsung Portable SSD T5 USB 3.1</i>
+</td>
+<td>500GB
+</td>
+<td>3.1
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>SanDisk 64 GB Ultra Fit CZ430 3.1 Mini Nano Flash</i>
+</td>
+<td>64GB
+</td>
+<td>3.1
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Kingston DataTraveler DTSE9 USB 2.0</i>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td>2.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Blue Generic USB 2.0</i>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td>2.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>SanDisk Cruzer Fit SDCZ33-064G-B35</i>
+</td>
+<td>64GB
+</td>
+<td>2.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>SanDisk Cruzer Fit SDCZ33-032G-B35</i>
+</td>
+<td>32GB
+</td>
+<td>2.0
+</td>
+<td>No
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>SanDisk Cruzer Glide USB 2.0 128 GB SDCZ60-128G-AW46</i>
+</td>
+<td>128GB
+</td>
+<td>2.0
+</td>
+<td>No
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>SanDisk Ultra Fit 64 GB USB Flash Drive USB 3.0</i>
+</td>
+<td>64GB
+</td>
+<td>3.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Toshiba TransMemory u363</i>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td>3.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>SanDisk Cruzer Blade</i>
+</td>
+<td>32GB
+</td>
+<td>2.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>PNY Imation Nano Pro Flash Drive USB 2.0</i>
+</td>
+<td>0GB
+</td>
+<td>2.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>SanDisk Cruzer Blade 128GB USB 2.0 Flash Drive SDCZ50-128G-B35</i>
+</td>
+<td>128GB
+</td>
+<td>2.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Samsung Evo 256GB SD CARD (the red one) + Trascendent sd card reader</i>
+</td>
+<td>256GB
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Samsung Evo Plus 128GB MicroSD (red) + Kingston FCR-ML3C MobileLite Duo Reader</i>
+</td>
+<td>128GB
+</td>
+<td>3.1
+</td>
+<td>No
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>TOSHIBA HAYABUSA BLANCO</i>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Kingston DataTraveler G2</i>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Philips Snow Usb 2.0</i>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td>2.0
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>SanDisk Ultra USB 3.0 128 GB SDCZ48-128G-AW46</i>
+</td>
+<td>128GB
+</td>
+<td>3.0
+</td>
+<td>No
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Emtec 16GB USB 2.0</i>
+</td>
+<td>16GB
+</td>
+<td>2.0
+</td>
+<td>No
+</td>
+<td>transparent red pen
+</td></tr>
+<tr style="">
+<td><i>SanDisk Cruzer Blade 64GB USB2.0 SDCZ50-064G</i>
+</td>
+<td>64GB
+</td>
+<td>2.0
+</td>
+<td>No
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Lexar Professional JumpDrive S25 32GB USB 3.0 LJDS25-32GABEU</i>
+</td>
+<td>32GB
+</td>
+<td>3.0
+</td>
+<td>No
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>Silicon Power 16GB USB 2.0 Touch T01</i>
+</td>
+<td>16GB
+</td>
+<td>2.0
+</td>
+<td>No
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+<tr style="">
+<td><i>SanDisk Ultra USB 3.0 32 GB SDCZ48-032G</i>
+</td>
+<td>32GB
+</td>
+<td>3.0
+</td>
+<td>No
+</td>
+<td>Results might vary from unit to unit
+</td></tr>
+
+<tr style="">
+<td><i>MicroCenter USB 3.0 64GB (Blue)</i>
+</td>
+<td>64GB
+</td>
+<td>3.0
+</td>
+<td>No
+</td>
+<td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
+</td></tr>
+</tbody><tfoot></tfoot></table>
+
 # Using a HDD
 
 PSC suports up to 2TB external HDD for storage. But the PSC does NOT support all manufacturers' hdds, so use Western Digital drives. Format as MBR/EXFat & connect via OTG with a sufficiently capable power brick. Unfortunately, GPT/NTFS formats are NOT supported by the PSC. If you buy a new drive, you'll need to format it as WD uses the GPT format, stock won't be recognized.
