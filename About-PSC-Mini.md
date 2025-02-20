@@ -10,6 +10,63 @@ The PlayStation Classic ships with two replica PlayStation Controllers (the orig
 
 The Classic uses the ReARMed branch of the free and open source emulator PCSX to play its games. 
 
+<tbody><tr>
+<th>Component</th>
+<th>Type
+</th></tr>
+<tr>
+<td><a href="/psclassic/CPU" title="CPU">CPU</a></td>
+<td><i>MediaTek</i> MT8167A @1.5GHz (Quad Core ARM Cortex-A35)
+</td></tr>
+<tr>
+<td><a href="/psclassic/GPU" title="GPU">GPU</a></td>
+<td>PowerVR GE8300
+</td></tr>
+<tr>
+<td><a href="/psclassic/edit/Memory?redlink=1" class="new" title="Memory (page does not exist)">Memory</a></td>
+<td>2x <i>Samsung</i> K4B4G1646E-BYMA (1GB DDR3-1866)
+</td></tr>
+<tr>
+<td><a href="/psclassic/edit/Storage?redlink=1" class="new" title="Storage (page does not exist)">Storage</a></td>
+<td><i>Samsung</i> KLMAG1JETD-B041 (16GB eMMC 5.1)
+</td></tr>
+<tr>
+<td><a href="/psclassic/edit/USB?redlink=1" class="new" title="USB (page does not exist)">USB</a></td>
+<td><i>RealTek</i> RTS5482 (USB 2.0 Hub Controller)
+</td></tr>
+<tr>
+<td><a href="/psclassic/edit/PMIC?redlink=1" class="new" title="PMIC (page does not exist)">PMIC</a></td>
+<td><i>MediaTek</i> MT6392A
+</td></tr>
+<tr>
+<td><a href="/psclassic/Motherboard" title="Motherboard">Motherboard</a></td>
+<td>Sony LM-11 (1-984-020-11)
+</td></tr>
+<tr>
+<td>Ports</td>
+<td>1x HDMI, 2x USB 2.0 (Controllers), 1x micro USB (PSU)
+</td></tr>
+<tr>
+<td><a href="/psclassic/edit/Emulator?redlink=1" class="new" title="Emulator (page does not exist)">Emulator</a></td>
+<td><i>PCSX ReARMed</i>
+</td></tr>
+<tr>
+<td>Resolution</td>
+<td>720p, 480p (via HDMI)
+</td></tr>
+<tr>
+<td>Power</td>
+<td>DC 5V/1A (micro USB)
+</td></tr>
+<tr>
+<td>Dimension</td>
+<td>149 x 33 x 105 mm
+</td></tr>
+<tr>
+<td>Weight</td>
+<td>170 g
+</td></tr></tbody>
+
 # OS
 
 [Rockman](https://modmyclassic.com/wiki/index.php?title=Rockman) is the default embedded system shipped with the [PlayStation Classic](https://modmyclassic.com/wiki/index.php?title=PlayStation_Classic). It is a [Linux](https://modmyclassic.com/wiki/index.php?title=Linux&action=edit&redlink=1) system with the default emulator being [PCSX ReARMed](https://modmyclassic.com/wiki/index.php?title=PCSX_ReARMed).
