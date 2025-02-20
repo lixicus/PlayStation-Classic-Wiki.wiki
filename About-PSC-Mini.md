@@ -17,31 +17,31 @@ The Classic uses the ReARMed branch of the free and open source emulator PCSX to
 <th>Type
 </th></tr>
 <tr>
-<td><a href="/psclassic/CPU" title="CPU">CPU</a></td>
+<td><a href="" title="CPU">CPU</a></td>
 <td><i>MediaTek</i> MT8167A @1.5GHz (Quad Core ARM Cortex-A35)
 </td></tr>
 <tr>
-<td><a href="/psclassic/GPU" title="GPU">GPU</a></td>
+<td><a href="" title="GPU">GPU</a></td>
 <td>PowerVR GE8300
 </td></tr>
 <tr>
-<td><a href="/psclassic/edit/Memory?redlink=1" class="new" title="Memory (page does not exist)">Memory</a></td>
+<td><a href="" class="new" title="Memory (page does not exist)">Memory</a></td>
 <td>2x <i>Samsung</i> K4B4G1646E-BYMA (1GB DDR3-1866)
 </td></tr>
 <tr>
-<td><a href="/psclassic/edit/Storage?redlink=1" class="new" title="Storage (page does not exist)">Storage</a></td>
+<td><a href="" class="new" title="Storage (page does not exist)">Storage</a></td>
 <td><i>Samsung</i> KLMAG1JETD-B041 (16GB eMMC 5.1)
 </td></tr>
 <tr>
-<td><a href="/psclassic/edit/USB?redlink=1" class="new" title="USB (page does not exist)">USB</a></td>
+<td><a href="" class="new" title="USB (page does not exist)">USB</a></td>
 <td><i>RealTek</i> RTS5482 (USB 2.0 Hub Controller)
 </td></tr>
 <tr>
-<td><a href="/psclassic/edit/PMIC?redlink=1" class="new" title="PMIC (page does not exist)">PMIC</a></td>
+<td><a href="" class="new" title="PMIC (page does not exist)">PMIC</a></td>
 <td><i>MediaTek</i> MT6392A
 </td></tr>
 <tr>
-<td><a href="/psclassic/Motherboard" title="Motherboard">Motherboard</a></td>
+<td><a href="" title="Motherboard">Motherboard</a></td>
 <td>Sony LM-11 (1-984-020-11)
 </td></tr>
 <tr>
@@ -49,7 +49,7 @@ The Classic uses the ReARMed branch of the free and open source emulator PCSX to
 <td>1x HDMI, 2x USB 2.0 (Controllers), 1x micro USB (PSU)
 </td></tr>
 <tr>
-<td><a href="/psclassic/edit/Emulator?redlink=1" class="new" title="Emulator (page does not exist)">Emulator</a></td>
+<td><a href="" class="new" title="Emulator (page does not exist)">Emulator</a></td>
 <td><i>PCSX ReARMed</i>
 </td></tr>
 <tr>
