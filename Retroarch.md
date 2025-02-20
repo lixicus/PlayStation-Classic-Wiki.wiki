@@ -8,7 +8,7 @@ Unzip AllCores.zip file or move individual core files by copying the core files 
 # Configs
 
 ## How to Remove RetroArch's Splashscreen
-Go in your usb drive in    retroarch/retroboot/retroboot.cfg and open it in notepad++ where you will see options to turn off the splashcreen.
+Go in your usb drive in <code>retroarch/retroboot/retroboot.cfg </code> and open it in notepad++ where you will see options to turn off the splashcreen.
 
 ##  How to make SONY's UI carrousel save state work with retroarch
 While in Retroarch open Retroarch > Settings > Saving > Disable Save State Compression > Save config.
