@@ -649,7 +649,7 @@ Once paired, hold Select + Right for 3 seconds until the adapter flashes
 
 # 8bitdo dongle. How to enable vibrations on PS4 controller.
 
-Enter RetroArch and hold SELECT and UP for 3 seconds.
+Enter RetroArch and hold <code>SELECT and UP </code>for 3 seconds.
 Then you will be in xinput mode so your controller will work like an standard xbox pad with rumble.
 
 # PSC Schematic
