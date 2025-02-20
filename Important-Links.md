@@ -25,6 +25,12 @@
 
 [r/classicmods](https://www.reddit.com/r/classicmods/)
 
+# Discord Pages
+
+https://discord.com/invite/8gygsrw
+
+https://discord.com/invite/AHUS3RM
+
 # Game Compatibility Lists
 
 [Problematic Games List](https://docs.google.com/spreadsheets/d/1m04jKbd47VzOCNj6_Bre55RFmZFUg6SvCVFQPFqxfB0/edit?gid=0#gid=0)
