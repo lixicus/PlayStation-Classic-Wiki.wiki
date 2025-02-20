@@ -9,3 +9,60 @@ The PlayStation Classic is a dedicated video game console by Sony Interactive En
 The PlayStation Classic ships with two replica PlayStation Controllers (the original model, which are without analog sticks), an HDMI cable, and a USB Micro-A to standard USB-A cable. An AC adapter for the console is sold separately. The console weighs about 170 grams (0.37 lb) and is about 149 mm × 33 mm × 105 mm (5.9 in × 1.3 in × 4.1 in) in size, approximately 80% smaller in volume than the original PlayStation and 45% smaller in width and length. It includes ports for both controllers, HDMI output, and power via USB. The controller's cords measure approximately 1.5 metres (4.9 ft) long. It cannot use PlayStation memory cards. Internally, the console uses a MediaTek 8167a Quad A35 system on a chip with four central processing cores clocked at @ 1.3 GHz and a Power VR GE8300 graphics processing unit. It includes 16 GB of eMMC flash storage and 1 GB of DDR3 memory.
 
 The Classic uses the ReARMed branch of the free and open source emulator PCSX to play its games. 
+
+# OS
+
+Rockman is the default embedded system shipped with the [PlayStation Classic](https://modmyclassic.com/wiki/index.php?title=PlayStation_Classic). It is a [Linux](https://modmyclassic.com/wiki/index.php?title=Linux&action=edit&redlink=1) system with the default emulator being [PCSX ReARMed](https://modmyclassic.com/wiki/index.php?title=PCSX_ReARMed).
+
+## Open Source Software Used in PlayStation Classic
+
+Sony released some (most? all?) of their software to be compliant with the GPL.
+
+    alsa-lib
+    alsa-utils
+    android-tools-adbd
+    base-files
+    bash
+    busybox
+    cairo
+    coreutils
+    data-ubi-mnt
+    e2fsprogs
+    expat
+    fontconfig
+    FreeType
+    fuse
+    glibc
+    gnupg
+    kmod
+    libcap
+    libdrm
+    liberation-fonts
+    libevdev
+    libffi
+    libiconv, libcharset
+    libinput
+    libjpeg-turbo
+    libpam
+    libxkbcommon
+    Linux kernel
+    mtdev
+    ncurses
+    netbase
+    openssl
+    opkg-utils
+    os-release
+    PCSX ReARMed
+    pixman
+    readline
+    run-postinsts
+    shadow
+    shadow-securetty
+    systemd
+    systemd-serialgetty
+    update-rc.d
+    util-linux
+    volatile-binds
+    wayland
+    weston
+    xkeyboard-config
