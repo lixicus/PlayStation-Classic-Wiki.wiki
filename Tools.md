@@ -24,3 +24,6 @@ If for some reason you're getting a performance hit using chd try this instead:
 # PNGoo
 
 [PNGoo](https://pngquant.org/PNGoo.0.1.1.zip) is a lossy PNG compressor program. It can be used to compress or png files down with losing much quality. This is extremely useful when cutting down file sizes of cover art.
+
+[# Caesium Image Compressor
+It let's you compress your pictures up to 90% without visible quality loss
