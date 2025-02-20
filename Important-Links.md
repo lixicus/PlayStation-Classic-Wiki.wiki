@@ -24,3 +24,7 @@
 [r/PlaystationClassic](https://www.reddit.com/r/PlaystationClassic/)
 
 [r/classicmods](https://www.reddit.com/r/classicmods/)
+
+# Game Compatibility Lists
+
+[Problematic Games List](https://docs.google.com/spreadsheets/d/1m04jKbd47VzOCNj6_Bre55RFmZFUg6SvCVFQPFqxfB0/edit?gid=0#gid=0)
