@@ -11,14 +11,14 @@ Unzip AllCores.zip file or move individual core files by copying the core files 
 Go in your usb drive in <code>retroarch/retroboot/retroboot.cfg </code> and open it in notepad++ where you will see options to turn off the splashcreen.
 
 ##  How to make SONY's UI carrousel save state work with retroarch
-While in Retroarch open Retroarch > Settings > Saving > Disable Save State Compression > Save config.
+While in Retroarch open <code>Retroarch > Settings > Saving > Disable Save State Compression > Save config. </code>
 
-Then in the RetroArch Main Menu > Configuration File > Save Current Configuration.
+Then in the <code>RetroArch Main Menu > Configuration File > Save Current Configuration. </code>
 
 ## How to setup and add CRT Shaders
 
 Extract the shader zips to RetroArch shaders folder 
-(project_eris\opt\retroarch\config\retroarch\shaders\) 
+<code>project_eris\opt\retroarch\config\retroarch\shaders\ </code>
 
 https://buildbot.libretro.com/assets/frontend/
 
@@ -27,7 +27,7 @@ Pause your game, enter the Quick Menu; choose Shaders, load shader preset, and t
 Use the shader CRT-potato (warm or cool depending on what looks best on your tv).
 
 ## Turn off Onscreen Notifications
-Go to Settings -> Onscreen Display -> Onscreen Notifications and toggle off Onscreen Notifications
+Go to <code>Settings -> Onscreen Display -> Onscreen Notifications and toggle off Onscreen Notifications </code>
 
 ## Fix for Blurred Games
 
@@ -40,7 +40,7 @@ If you want to reduce jaggedness then enable high-res mode and high-res speedhac
 
 For high res mode, start a game and then pop quick menu and go to options for core from quick menu. You should see high-res and high-res speedhack in there.
 
-For bilinear, in RA main menu or when game isn't launched, settings -> video -> bilinear filtering
+For bilinear, in RA main menu or when game isn't launched, <code>settings -> video -> bilinear filtering </code>
 Some games might have frame drops in high-res mode, but most can handle it
 (so long as you're also not using shaders, rewind, other expensive things on top)
 
