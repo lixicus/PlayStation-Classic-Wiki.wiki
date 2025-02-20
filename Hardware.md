@@ -513,7 +513,10 @@ anyway.
 
 <ul>
 <li>Always insert your Wifi adapter into an OTG or externally powered USB hub</li>
-<li>Drivers can be placed in <code>project_eris\etc\project_eris\SUP\modules</code>
+<li>Drivers can be placed in
+
+    project_eris\etc\project_eris\SUP\modules
+
 </li>
 <li>Edit and include the name of the module in <code>project_eris\etc\project_eris\CFG\modules_to_load</code> to add your module</li>
 <li>Firmware needs to be placed in <code>project_eris\network\lib\firmware</code>
