@@ -509,7 +509,7 @@ anyway.
 </tbody>
 </table>
 
-# Wifi
+# Using Wifi adapter
 
 <ul>
 <li>Always insert your Wifi adapter into an OTG or externally powered USB hub</li>
