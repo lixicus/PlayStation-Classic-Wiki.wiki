@@ -99,7 +99,7 @@ If for some reason you're getting a performance hit using chd try this instead:
 
 # Hasoon2000’s PSC Toolkit
 
-[PSCToolkit](https://mega.nz/folder/BRFHGQgC#rpQdDBfKZpvgmsnENsm-vQ) is to help those who have somehow corrupted their PSC or those that want to revert back to the stock firmware, there is now an easier way to do it by minimizing the tech jargon or learning to use Google’s FASTBOOT system.
+[PSCToolkit](https://mega.nz/folder/BRFHGQgC#rpQdDBfKZpvgmsnENsm-vQ) is a recovery tool to help those who have somehow corrupted their PSC Mini or those that want to revert back to the stock firmware, there is now an easier way to do it by minimizing the tech jargon or learning to use Google’s FASTBOOT system.
 
 Now, 1st and foremost, the PSCToolkit folder MUST be placed in the root of C:\ Drive. If it is not, this program will not work. You will need a copy of your LBOOT.EPB and/or LRECOVERY.EPB for this to work. If you don't have a copy, you can probably find one online or borrow your friend's files. I was able to restore someone's PSC with my files and re-mod it again with no issues.
 
