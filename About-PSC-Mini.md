@@ -10,6 +10,8 @@ The PlayStation Classic ships with two replica PlayStation Controllers (the orig
 
 The Classic uses the ReARMed branch of the free and open source emulator PCSX to play its games. 
 
+<table class="wikitable">
+
 <tbody><tr>
 <th>Component</th>
 <th>Type
@@ -65,7 +67,7 @@ The Classic uses the ReARMed branch of the free and open source emulator PCSX to
 <tr>
 <td>Weight</td>
 <td>170 g
-</td></tr></tbody>
+</td></tr></tbody></table>
 
 # OS
 
