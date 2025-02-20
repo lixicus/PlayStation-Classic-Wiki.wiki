@@ -28,3 +28,27 @@ If for some reason you're getting a performance hit using chd try this instead:
 # Caesium Image Compressor
 
 [Caesium](https://saerasoft.com/caesium/#downloads) let's you compress lots of your pictures by up to 90% without visible quality loss.
+
+# Skraper UI
+
+<table role="table">
+<thead>
+<tr>
+<th align="left">Name</th>
+<th align="center">Required</th>
+<th align="left">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><a href="http://skraper.net/" rel="nofollow">Skraper UI Download</a></td>
+<td align="center">🟢</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><a href="https://www.screenscraper.fr/" rel="nofollow">Screen Scraper Acccount</a></td>
+<td align="center">🔴</td>
+<td align="left">Not required but useful for faster scraping</td>
+</tr>
+</tbody>
+</table>
