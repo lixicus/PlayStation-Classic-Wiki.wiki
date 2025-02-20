@@ -1,3 +1,5 @@
-Welcome to the PlayStation Classic Wiki page !
+Welcome to the PlayStation Classic Mini Wiki page !
 
-How did this started !? Being sick and tired of searching different sources and links that i had to bookmarked all over the place over the years for everything to do with the PSC Mini, i decided to make this wiki page for everything to do with the platform, to help anyone interested in researching the platform. I would also like to thank everyone that had contributed to these projects, for the love and time invested in them, you are the reason this world is a better place.
+How did this started !? Being sick and tired of searching different sources and links that i had to bookmarked all over the place over the years for everything to do with the PSC Mini, i decided to make this wiki page for everything to do with the platform, to help anyone interested in researching the platform. 
+
+I would like to thank everyone in the community who had a contribution in making these projects posible, for your love and time invested, i want you to know you are real rock stars and the reason this world is getting better.
