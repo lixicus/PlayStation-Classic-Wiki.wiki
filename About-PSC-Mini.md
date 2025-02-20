@@ -12,7 +12,7 @@ The Classic uses the ReARMed branch of the free and open source emulator PCSX to
 
 # OS
 
-Rockman is the default embedded system shipped with the [PlayStation Classic](https://modmyclassic.com/wiki/index.php?title=PlayStation_Classic). It is a [Linux](https://modmyclassic.com/wiki/index.php?title=Linux&action=edit&redlink=1) system with the default emulator being [PCSX ReARMed](https://modmyclassic.com/wiki/index.php?title=PCSX_ReARMed).
+[Rockman](https://modmyclassic.com/wiki/index.php?title=Rockman) is the default embedded system shipped with the [PlayStation Classic](https://modmyclassic.com/wiki/index.php?title=PlayStation_Classic). It is a [Linux](https://modmyclassic.com/wiki/index.php?title=Linux&action=edit&redlink=1) system with the default emulator being [PCSX ReARMed](https://modmyclassic.com/wiki/index.php?title=PCSX_ReARMed).
 
 ## Open Source Software Used in PlayStation Classic
 
