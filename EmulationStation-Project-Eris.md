@@ -79,3 +79,17 @@
 <ol start="4">
 <li>Save file</li>
 </ol>
+
+# PPSSPP / Drastic
+
+<ol>
+<li>
+<p>Download <a href="https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Files/ES_Additions.zip" rel="nofollow">ES Additions from ShreyaRayne</a></p>
+</li>
+<li>
+<p>Download <a href="https://classicmodscloud.com/project_eris/mods/1.0.0/ppsspp_1.9.3_SONYPSC-2a76633.mod" rel="nofollow">PPSSPP</a> and <a href="https://classicmodscloud.com/project_eris/mods/1.0.0/drastic_2.5.0.4_SONYPSC-8217665.mod" rel="nofollow">Drastic</a> standalone and place it in the mods folder of your Poject Eris adapter</p>
+</li>
+<li>
+<p>Copy and overwrite the <code>project_eris</code> folder/files from the ES_Additions.7z over to your Project Eris adapter</p>
+</li>
+</ol>
