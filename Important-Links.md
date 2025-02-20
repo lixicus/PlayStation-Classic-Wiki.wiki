@@ -1,6 +1,5 @@
 # Official Site
-
-https://www.playstation.com/en-us/explore/playstation-classic/
+[SONY](https://www.playstation.com/en-us/explore/playstation-classic/)
 
 # Wikis
 
