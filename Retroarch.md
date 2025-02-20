@@ -44,13 +44,13 @@ For bilinear, in RA main menu or when game isn't launched, <code>Settings -> Vid
 Some games might have frame drops in high-res mode, but most can handle it
 (so long as you're also not using shaders, rewind, other expensive things on top)
 
-When game is launched with RA, <code>start+select </code>.
+When game is launched with RA, <code>START + SELECT </code>.
 
-Stock emu menu is <code>select+triangle </code>
+Stock emu menu is <code>SELECT + TRIANGLE </code>
 High res mode is in both emus
 
 # Hotkeys
 
-<code>Select + Triangle </code>= Special Stock Menu
+<code>SELECT + TRIANGLE </code>= Special Stock Menu
 
-<code>Select + Start </code>= Retroarch Menu
+<code>SELECT + START </code>= Retroarch Menu
