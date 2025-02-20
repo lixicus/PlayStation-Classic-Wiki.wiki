@@ -2,7 +2,7 @@
 
 [CDMage](https://www.romhacking.net/utilities/1435/) is a useful program to use if (for some reason) you don't want to use CHD files but want single bin/cue files for your disc based games. The program has more usages such as extracting files from a game.
 
-Simply Load Cue > File > Save As > (Don't change track modes) Ok
+Simply Load Cue > File > Save As > (Don't change track modes) OK.
 
 # CHDMan
 
@@ -10,10 +10,13 @@ CHD is a compressed file format. It can be used for various emulators and is qui
 
 [CHDMan Download](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Extra/chdman.zip)
 
-Simply place your bin/cue, gdi, or iso files into the same folder as CHDMan and run this command or use the bat file included
+Simply place your bin/cue, gdi, or iso files into the same folder as CHDMan and run this command or use the bat file included:
+
 > <p>CUE/GDI/ISO to CHD (Standard)</p>
     for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd"
+
 If for some reason you're getting a performance hit using chd try this instead:
+
 > <p>CUE/GDI/ISO to CHD (disabled LZMA)</p>
     for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd" -c cdzl,cdfl
 
@@ -27,7 +30,7 @@ If for some reason you're getting a performance hit using chd try this instead:
 
 # Caesium Image Compressor
 
-[Caesium](https://saerasoft.com/caesium/#downloads) let's you compress lots of your pictures by up to 90% without visible quality loss.
+[Caesium](https://saerasoft.com/caesium/#downloads) let's you compress lots of your pictures in bulk by up to 90% without visible quality loss.
 
 # Skraper UI
 
