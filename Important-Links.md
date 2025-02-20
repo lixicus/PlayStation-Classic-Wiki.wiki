@@ -1,7 +1,8 @@
-# Official SONY Page
+# Official SONY PSC Page
+
 [SONY](https://www.playstation.com/en-us/explore/playstation-classic/)
 
-# Wiki Pages
+# Console Wiki Pages
 
 [Playstation Classic Mini modmyclassic Wiki](https://modmyclassic.com/wiki/index.php?title=PlayStation_Classic)
 
@@ -11,7 +12,7 @@
 
 [Playstation Classic Mini psdev Wiki](https://www.psdevwiki.com/psclassic/PlayStation_Classic)
 
-# Mods Pages
+# Mod Firmware Pages
 
 [BleemSync](https://modmyclassic.com/bleemsync/)
 
@@ -25,19 +26,19 @@
 
 [PlayStation Classic root shell through UART serial](https://gist.github.com/yifanlu/3e815170efd78ab6e75ef2da8ba8c792)
 
-# Reddit Pages
+# Reddit Community Pages
 
 [r/PlaystationClassic](https://www.reddit.com/r/PlaystationClassic/)
 
 [r/classicmods](https://www.reddit.com/r/classicmods/)
 
-# Discord Pages
+# Discord Community Pages
 
 [modmyclassic](https://discord.com/invite/8gygsrw)
 
 [AutoBleem](https://discord.com/invite/AHUS3RM)
 
-# Game Compatibility Lists
+# Game Compat Lists
 
 ## WARNING ! Lists may not be up to date for post 2019 data on updated new Retroarch Cores.
 
