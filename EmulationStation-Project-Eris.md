@@ -8,3 +8,56 @@
 <p>Use a MAME 2003-Plus or MAME 0.78 romset. Libretro info <a href="https://docs.libretro.com/guides/arcade-getting-started/#step-2-use-the-correct-version-romsets-for-that-emulator" rel="nofollow">here</a></p>
 </li>
 </ol>
+
+# Dreamcast / Genesis
+
+<ol>
+<li>
+<p>Switch out the Dreamcast and Genesis cores with <a href="https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Files/km_flycast_xtreme_libretro.zip" rel="nofollow">kmfd's Flycast core</a> &amp; an <a href="https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Cores/cores/genesis_plus_gx_libretro.so" rel="nofollow">updated build of Genesis Plus GX</a> cores to fix launching issues.</p>
+</li>
+<li>
+<p>Rename the Flycast core to <code>flycast_libretro.so</code> or edit the <code>es_systems.cfg</code> to reflect the change</p>
+</li>
+</ol>
+
+# Atari 800
+
+<ol>
+<li>
+<p>Make sure to add your atari800 bios before launching the core</p>
+</li>
+<li>
+<p>If you launched the core beforehand then simply delete the file <code>atari800.cfg</code> in <code>project_eris\opt\retroarch\config\retroarch\</code></p>
+</li>
+</ol>
+
+# Atari 2600
+
+<ol>
+<li>
+<p>Open <code>project_eris\opt\emulationstation\.emulationstation\es_systems.cfg</code> with a notepad editor</p>
+</li>
+<li>
+<p>CTRL+F <code>a2600</code></p>
+</li>
+<li>
+<p>Switch <code>&lt;command&gt;es_launch_ra stella_libretro.so %ROM%&lt;/command&gt;</code> to <code>&lt;command&gt;es_launch_ra stella2014_libretro.so %ROM%&lt;/command&gt;</code></p>
+</li>
+<li>
+<p>Save file</p>
+</li>
+</ol>
+
+# N64
+
+<ol>
+<li>
+<p>Open <code>project_eris\opt\emulationstation\.emulationstation\es_systems.cfg</code> with a notepad editor</p>
+</li>
+<li>
+<p>CTRL+F <code>n64</code></p>
+</li>
+<li>
+<p>Switch <code>&lt;command&gt;es_launch_ra parallel_n64_libretro.so %ROM%&lt;/command&gt;</code> to one of these choices:</p>
+</li>
+</ol>
