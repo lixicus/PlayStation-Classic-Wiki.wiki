@@ -4,6 +4,8 @@
 
 # Mods
 
+[BleemSync](https://modmyclassic.com/bleemsync/)
+
 [Project Eris](https://modmyclassic.com/project-eris/)
 
 [AutoBleem](https://github.com/AKA-Axanar/AutoBleem)
