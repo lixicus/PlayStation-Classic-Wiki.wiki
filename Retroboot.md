@@ -1,3 +1,3 @@
 # About RetroBoot 
 
-It lets you use a version of RetroArch onto your PlayStation Classic. It’s the bare minimum tool and uses minimal resources. You can add more PlayStation games and games from other consoles and they will all be loaded through RetroBoot’s version of RetroArch. If you are not familiar with RetroArch, it’s basically an emulator thats highly configurable to play all types of ROM files with the help of cores.
+It lets you use a version of RetroArch onto your PlayStation Classic. It’s the bare minimum tool and uses minimal resources. You can add more PlayStation games and games from other consoles and they will all be loaded through [RetroBoot](https://www.reddit.com/r/PlaystationClassic/comments/ikhv3v/retroboot_12_the_lightweight_alternative/)’s version of RetroArch. If you are not familiar with RetroArch, it’s basically an emulator thats highly configurable to play all types of ROM files with the help of cores.
