@@ -18,51 +18,51 @@ Rockman is the default embedded system shipped with the [PlayStation Classic](ht
 
 Sony released some (most? all?) of their software to be compliant with the GPL.
 
-    alsa-lib
-    alsa-utils
-    android-tools-adbd
-    base-files
-    bash
-    busybox
-    cairo
-    coreutils
-    data-ubi-mnt
-    e2fsprogs
-    expat
-    fontconfig
-    FreeType
-    fuse
-    glibc
-    gnupg
-    kmod
-    libcap
-    libdrm
-    liberation-fonts
-    libevdev
-    libffi
-    libiconv, libcharset
-    libinput
-    libjpeg-turbo
-    libpam
-    libxkbcommon
-    Linux kernel
-    mtdev
-    ncurses
-    netbase
-    openssl
-    opkg-utils
-    os-release
-    PCSX ReARMed
-    pixman
-    readline
-    run-postinsts
-    shadow
-    shadow-securetty
-    systemd
-    systemd-serialgetty
-    update-rc.d
-    util-linux
-    volatile-binds
-    wayland
-    weston
-    xkeyboard-config
+*     alsa-lib
+*     alsa-utils
+*     android-tools-adbd
+*     base-files
+*     bash
+*     busybox
+*     cairo
+*     coreutils
+*     data-ubi-mnt
+*     e2fsprogs
+*     expat
+*     fontconfig
+*     FreeType
+*     fuse
+*     glibc
+*     gnupg
+*     kmod
+*     libcap
+*     libdrm
+*     liberation-fonts
+*     libevdev
+*     libffi
+*     libiconv, libcharset
+*     libinput
+*     libjpeg-turbo
+*     libpam
+*     libxkbcommon
+*     Linux kernel
+*     mtdev
+*     ncurses
+*     netbase
+*     openssl
+*     opkg-utils
+*     os-release
+*     PCSX ReARMed
+*     pixman
+*     readline
+*     run-postinsts
+*     shadow
+*     shadow-securetty
+*     systemd
+*     systemd-serialgetty
+*     update-rc.d
+*     util-linux
+*     volatile-binds
+*     wayland
+*     weston
+*     xkeyboard-config
