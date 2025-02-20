@@ -11,9 +11,9 @@ Unzip AllCores.zip file or move individual core files by copying the core files 
 Go in your usb drive in <code>retroarch/retroboot/retroboot.cfg </code> and open it in notepad++ where you will see options to turn off the splashcreen.
 
 ##  How to make SONY's UI carrousel save state work with retroarch
-While in Retroarch open <code>Retroarch > Settings > Saving > Disable Save State Compression > Save config. </code>
+While in Retroarch open <code>Retroarch > Settings > Saving > Disable Save State Compression > Save config </code>.
 
-Then in the <code>RetroArch Main Menu > Configuration File > Save Current Configuration. </code>
+Then in the <code>RetroArch Main Menu > Configuration File > Save Current Configuration </code>.
 
 ## How to setup and add CRT Shaders
 
@@ -40,13 +40,13 @@ If you want to reduce jaggedness then enable high-res mode and high-res speedhac
 
 For high res mode, start a game and then pop quick menu and go to options for core from quick menu. You should see high-res and high-res speedhack in there.
 
-For bilinear, in RA main menu or when game isn't launched, <code>settings -> video -> bilinear filtering </code>.
+For bilinear, in RA main menu or when game isn't launched, <code>Settings -> Video -> Bilinear Filtering </code>.
 Some games might have frame drops in high-res mode, but most can handle it
 (so long as you're also not using shaders, rewind, other expensive things on top)
 
-When game is launched with RA, start+select.
+When game is launched with RA, <code>start+select </code>.
 
-Stock emu menu is select+triangle
+Stock emu menu is <code>select+triangle </code>
 High res mode is in both emus
 
 # Hotkeys
