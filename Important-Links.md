@@ -9,6 +9,8 @@
 
 [Playstation Classic Mini Fandom Wiki](https://playstation.fandom.com/wiki/PlayStation_Classic)
 
+[Playstation Classic Mini psdev Wiki](https://www.psdevwiki.com/psclassic/PlayStation_Classic)
+
 # Mods Pages
 
 [BleemSync](https://modmyclassic.com/bleemsync/)
