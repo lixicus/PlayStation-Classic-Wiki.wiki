@@ -97,7 +97,7 @@ If for some reason you're getting a performance hit using chd try this instead:
 </tbody>
 </table>
 
-# Hasoon2000’s PSC Toolkit Recovery Tool
+# Hasoon2000’s PSC Toolkit (Recovery Tools)
 
 [PSCToolkit](https://mega.nz/folder/BRFHGQgC#rpQdDBfKZpvgmsnENsm-vQ) is a recovery tool to help those who have somehow corrupted their PSC Mini or those that want to revert back to the stock firmware, there is now an easier way to do it by minimizing the tech jargon or learning to use Google’s FASTBOOT system.
 
