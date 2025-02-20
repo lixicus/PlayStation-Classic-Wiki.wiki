@@ -18,7 +18,8 @@ Then in the <code> RetroArch Main Menu > Configuration File > Save Current Confi
 ## How to setup and add CRT Shaders
 
 Extract the shader zips to RetroArch shaders folder 
-<code> project_eris\opt\retroarch\config\retroarch\shaders\ </code>
+
+    project_eris\opt\retroarch\config\retroarch\shaders\
 
 https://buildbot.libretro.com/assets/frontend/
 
