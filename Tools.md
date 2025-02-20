@@ -56,7 +56,7 @@ If for some reason you're getting a performance hit using chd try this instead:
 </tbody>
 </table>
 
-## ScraperUi Tutorial
+## ScraperUI Tutorial
 
 <table role="table">
 <thead>
