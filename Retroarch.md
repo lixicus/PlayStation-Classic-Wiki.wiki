@@ -52,4 +52,5 @@ High res mode is in both emus
 # Hotkeys
 
 <code>Select + Triangle </code>= Special Stock Menu
+
 <code>Select + Start </code>= Retroarch Menu
