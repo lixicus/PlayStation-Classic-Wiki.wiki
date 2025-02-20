@@ -56,6 +56,10 @@ The most popular version of this is probably to use a powered USB hub.
 
 # USB Sticks Compatibility List
 
+Most  USB 3.0 flash drives work well with a powered USB hub, as their main  problem is that they need more power that the PSC USB ports can deliver.  Please be advised that mileage may vary due to a write current requirement.
+
+The following is an (incomplete) list of compatible drives and USB sticks for the PlayStation Classic:
+
 <table class="wikitable sortable -mw collapsible jquery-tablesorter mw-collapsible">
 <caption>
 <span class="mw-collapsible-toggle mw-collapsible-toggle-default mw-collapsible-toggle-expanded" role="button" tabindex="0"><a class="mw-collapsible-text">Collapse</a></span></caption>
