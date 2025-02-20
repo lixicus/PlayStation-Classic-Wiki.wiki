@@ -40,7 +40,7 @@ If you want to reduce jaggedness then enable high-res mode and high-res speedhac
 
 For high res mode, start a game and then pop quick menu and go to options for core from quick menu. You should see high-res and high-res speedhack in there.
 
-For bilinear, in RA main menu or when game isn't launched, <code>settings -> video -> bilinear filtering </code>
+For bilinear, in RA main menu or when game isn't launched, <code>settings -> video -> bilinear filtering </code>.
 Some games might have frame drops in high-res mode, but most can handle it
 (so long as you're also not using shaders, rewind, other expensive things on top)
 
@@ -51,5 +51,5 @@ High res mode is in both emus
 
 # Hotkeys
 
-Select + Triangle = Special Stock Menu
-Select + Start = Retroarch Menu
+<code>Select + Triangle </code>= Special Stock Menu
+<code>Select + Start </code>= Retroarch Menu
