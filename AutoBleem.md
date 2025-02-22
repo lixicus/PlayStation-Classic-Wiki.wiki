@@ -1,4 +1,4 @@
-WIP
+# AutoBleem installation
 
 # How to add Mods to AutoBleem
 
