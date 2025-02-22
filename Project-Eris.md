@@ -364,6 +364,10 @@ Copy the theme files on the USB in the root THEME folder.
 
 [Custom Themes](https://modmyclassic.com/wiki/index.php?title=PlayStation_Classic#Themes)
 
+# How to make a custom Project Eris Theme
+
+![](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Images/StockUIHelp.png)
+
 # How to add and modify Custom Mods
 
 Install:
