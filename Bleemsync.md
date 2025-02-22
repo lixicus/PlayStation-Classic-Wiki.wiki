@@ -2,7 +2,7 @@
 
 BleemSync is similar to AutoBleem where it uses its own interface. The interface replaces the console’s default layout but is very similar (you can even change it to the console’s default theme). What makes BleemSync stand out is it actually modifies the internal console’s files which allows it to accept all USB flash drives and OTG adapters, whereas the other two programs can only use compatible USB flash drives.
 
-# Bleemsync Uninstall
+# How to Uninstall Bleemsync
 
 There are 2 ways you can do this. The first is if you have a 100% stock backup of the system you can use the restore flags to restore the system to the default state. Alternatively if your backups contain a version of the BleemSync payload you will want to use the uninstall flag. I will explain the process for both. Note: You will need to have your usb formatted to FAT32 or ext4 to restore.
 
