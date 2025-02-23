@@ -140,6 +140,30 @@ Project ERIS (PlayStation Classic)
 * 011bc6518e6166206231080a4440b373 (EU/MAC/GOG)
 
 
+# EDuke32 (Duke Nukem 3D)
+
+**Duke Nukem 3D port comes pre-bundled with the Shareware episode by default, you don't need to provide the full game rom files if you don't own the game!**
+
+How to use :
+
+Project ERIS (PlayStation Classic)
+
+1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
+3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install. (**Note: If you want to just play the shareware version you can ignore the rest of the steps**)
+4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
+5. Copy your copy the files **DUKE3D.GRP** and **DUKE.RTS** from one of the following locations:
+
+  -   _Duke Nukem 3D: 20th Anniversary World Tour_ on Steam: _<path to Steam Library>\SteamApps\common\Duke Nukem 3D Twentieth Anniversary World Tour_.
+  -   _Duke Nukem 3D_ (3D Realms Anthology) on Steam: _<path to Steam Library>\SteamApps\common\Duke Nukem 3D\Duke Nukem 3D_.
+  -   _Duke Nukem 3D: Megaton Edition_ on Steam: _<path to Steam Library>\SteamApps\common\Duke Nukem 3D\gameroot\classic_.
+  -   _Duke Nukem 3D: Atomic Edition_ on GOG.com: _<Program Files>\GOG.com\Duke Nukem 3D_
+  -   _Duke Nukem 3D: Atomic Edition_ CD-ROM: _<CD root>\ATOMINST_
+  -   _Duke Nukem 3D_ CD-ROM: _<CD root>\DN3DINST_
+
+and copy it to: `USB:/project_eris/etc/project_eris/SUP/launchers/duke3d/`
+6. Delete the shareware version of Duke3d by removing `USB:/project_eris/etc/project_eris/SUP/launchers/duke3d/DUKE3D`
+
 # CorsixTH (Enhanced Theme Hospital)
 
 **Warning! This is currently a keyboard and mouse only game! There is no gamepad support. At minimum you will need a USB mouse connected!**
