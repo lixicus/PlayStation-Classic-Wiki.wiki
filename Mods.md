@@ -1,3 +1,19 @@
+# BRUTAL LZDooM (Enhanced BRUTAL DOOM Engine)
+
+- **Brutal DOOM by SERGEANT MARK IV**
+- **IDKFA soundtrack by [Andrew Hulshult](https://www.youtube.com/channel/UC7aHrlS_AuO_XfOrelhswXg)**
+
+How to use :
+
+Project ERIS (PlayStation Classic)
+
+1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
+3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
+4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
+5. Copy your base `.wad` file (i.e. `doom.wad`) to: `USB:/project_eris/etc/project_eris/SUP/launchers/lzdoom_brutal/WAD/`
+6. (Optional) You can load as many optional mod `.wad` `.pk3` files by adding them to: `USB:/project_eris/etc/project_eris/SUP/launchers/lzdoom_brutal/MODS/`
+
 # Xash3D (Half Life 1 Engine)
 
 NOTE: You are able to play a lot of different games that run on the Half Life 1 engine with Xash3D. Like Half Life Blue Shift, Opposing Force, etc. This tutorial will cover just the basic use of adding Half Life 1.
