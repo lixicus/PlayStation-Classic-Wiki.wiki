@@ -8,7 +8,6 @@ Project ERIS (PlayStation Classic)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 
-## ORIGINAL README
 ```
 ================================================================================
              Crispy DOOM / Hexen / Heretic port to AutoBleem
