@@ -293,4 +293,4 @@ Rumble only works in the PCSX ReARMed core when
 
 # Joystick
 
-[Joystick Xinput Conversion](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Images/psx.png)
+![](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Images/psx.png)
