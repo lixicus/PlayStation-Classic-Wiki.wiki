@@ -290,3 +290,7 @@ Rumble only works in the PCSX ReARMed core when
     The joypad device being used has rumble support.
     The ['Enable Vibration' core option](https://docs.libretro.com/library/pcsx_rearmed/#core-options) is set to On
     The corresponding user's Pad Type is set to analog
+
+# Joystick
+
+[Joystick Xinput Conversion](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Images/psx.png)
