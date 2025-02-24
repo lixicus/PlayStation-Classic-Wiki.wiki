@@ -372,6 +372,10 @@
 
 # Cores
 
+## Where to find cores : 
+
+[modmyclassic Repo](https://modmyclassic.com/sony-playstation-classic-retroarch-cores/)
+[Jetup Repo](https://github.com/Jetup13/PlayStation-Classic-Wiki/tree/main/Cores/cores)
 ## How to add Cores to Retroarch
 Unzip AllCores.zip file or move individual core files by copying the core files on the USB Drive in 
 
