@@ -1,0 +1,3 @@
+# PSC Accesories
+
+[Mini Stand](https://cults3d.com/en/3d-model/game/playstation-classic-mini-stand)
