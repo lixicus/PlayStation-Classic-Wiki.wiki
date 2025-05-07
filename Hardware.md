@@ -440,7 +440,7 @@ The following is an (incomplete) list of compatible drives and USB sticks for th
 </td></tr>
 </tbody><tfoot></tfoot></table>
 
-# Properly formatting a USB drive
+# Properly erasing and reinitializing a USB drive to MBR with diskpart
 
 So with the USB drive in the computer, open Command Prompt on Windows. 
 Type <code>diskpart</code>, hit enter, say yes to the prompt, wait for DISKPART> prompt and then run:
