@@ -445,13 +445,11 @@ The following is an (incomplete) list of compatible drives and USB sticks for th
 So with the USB drive in the computer, open Command Prompt on Windows. 
 Type <code>diskpart</code>, hit enter, say yes to the prompt, wait for DISKPART> prompt and then run:
 
-<code>list disk</code>
- - Find the disk number on the list that corresponds to your USB drive (based on size) and be sure, since this will erase a drive. Want to pick the right one.
+<code>list disk</code> - Find the disk number on the list that corresponds to your USB drive (based on size) and be sure, since this will erase a drive. Want to pick the right one.
 
 <code>select disk x</code> - Where x is the number of your drive, such as 2 (from list disk list).
 
-<code>list disk</code>
- - Now * will be shown next to the drive that we're going to erase. No going back.
+<code>list disk</code> - Now * will be shown next to the drive that we're going to erase. No going back.
 
 <code>clean</code>
 
