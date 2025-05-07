@@ -439,6 +439,7 @@ The following is an (incomplete) list of compatible drives and USB sticks for th
 <td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
 </td></tr>
 </tbody><tfoot></tfoot></table>
+
 # Properly formating USB stick
 
 So with USB drive in, open command prompt on Windows. type diskpart, hit enter, say yes to the prompt, wait for DISKPART> prompt and then run:
