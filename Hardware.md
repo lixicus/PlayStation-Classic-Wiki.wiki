@@ -439,6 +439,23 @@ The following is an (incomplete) list of compatible drives and USB sticks for th
 <td style="background: #ececec; color: grey; vertical-align: middle; text-align: center;"><small>N/A</small>
 </td></tr>
 </tbody><tfoot></tfoot></table>
+# Properly formating USB stick
+
+So with USB drive in, open command prompt on Windows. type diskpart, hit enter, say yes to the prompt, wait for DISKPART> prompt and then run:
+
+list disk
+find the disk number on the list that corresponds to your USB drive (based on size) and be sure, since this will erase a drive. Want to pick the right one.
+
+select disk x where x is the number of your drive, suck as 2 (from previous list)
+
+list disk
+Now * will be shown next to the drive that we're going to erase. No going back.
+
+clean
+create partition primary
+format fs=fat32 label=SONY quick
+
+Now drive will be wiped and reformatted fat32 and named SONY. Just needs files copied to it and see if you get lucky
 
 # Using a HDD
 
