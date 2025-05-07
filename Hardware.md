@@ -440,14 +440,15 @@ The following is an (incomplete) list of compatible drives and USB sticks for th
 </td></tr>
 </tbody><tfoot></tfoot></table>
 
-# Properly formating USB stick
+# Properly formatting a USB drive
 
-So with USB drive in, open command prompt on Windows. type <code>diskpart</code>, hit enter, say yes to the prompt, wait for DISKPART> prompt and then run:
+So with the USB drive in the computer, open Command Prompt on Windows. 
+Type <code>diskpart</code>, hit enter, say yes to the prompt, wait for DISKPART> prompt and then run:
 
 <code>list disk</code>
-find the disk number on the list that corresponds to your USB drive (based on size) and be sure, since this will erase a drive. Want to pick the right one.
+Find the disk number on the list that corresponds to your USB drive (based on size) and be sure, since this will erase a drive. Want to pick the right one.
 
-<code>select disk x</code> where x is the number of your drive, suck as 2 (from previous list)
+<code>select disk x</code> Where x is the number of your drive, such as 2 (from list disk list).
 
 <code>list disk</code>
 Now * will be shown next to the drive that we're going to erase. No going back.
@@ -458,7 +459,7 @@ Now * will be shown next to the drive that we're going to erase. No going back.
 
 <code>format fs=fat32 label=SONY quick</code>
 
-Now drive will be wiped and reformatted fat32 and named SONY. Just needs files copied to it and see if you get lucky
+Now drive will be wiped and reformatted fat32 and named SONY. Just needs the Project Eris or Autobleem files copied to it, depending what you've installed.
 
 # Using a HDD
 
