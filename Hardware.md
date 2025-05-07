@@ -453,7 +453,9 @@ find the disk number on the list that corresponds to your USB drive (based on si
 Now * will be shown next to the drive that we're going to erase. No going back.
 
 <code>clean</code>
+
 <code>create partition primary</code>
+
 <code>format fs=fat32 label=SONY quick</code>
 
 Now drive will be wiped and reformatted fat32 and named SONY. Just needs files copied to it and see if you get lucky
