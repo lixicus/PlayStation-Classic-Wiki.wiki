@@ -374,8 +374,6 @@
 
 ## Where to find cores
 
-[modmyclassic Repo](https://modmyclassic.com/sony-playstation-classic-retroarch-cores/)
-
 [Jetup13 Repo](https://github.com/Jetup13/PlayStation-Classic-Wiki/tree/main/Cores)
 
 [christianhaitian Repo](https://github.com/christianhaitian/retroarch-cores/tree/master/arm7hf)
