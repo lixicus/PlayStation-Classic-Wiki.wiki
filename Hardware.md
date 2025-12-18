@@ -671,6 +671,10 @@ For wireless adapters
     unpair_pair_controller
     }
 
+# How to enable vibrations on controllers
+
+Enter RetroArch and hold select and up for 3 seconds.Youll be in xinput mode so your controller will work like an standard xbox pad with rumble.
+
 # 8bitdo dongle. How to fix Wireless issues.
 
 DON'T update the firmware on the USB adapter. If you have, just use the tool 8bitdo tool to downgrade it to the oldest firmware. You can use either the brown adapter or the grey one.
