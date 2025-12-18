@@ -4,7 +4,7 @@
 
 # Console Wiki Pages
 
-[Playstation Classic Mini modmyclassic Wiki](https://modmyclassic.com/wiki/index.php?title=PlayStation_Classic)
+[Playstation Classic Mini modmyclassic Wiki](https://modmyclassic.com/?title=PlayStation_Classic)
 
 [Playstation Classic Mini Wikipedia Wiki](https://en.wikipedia.org/wiki/PlayStation_Classic)
 
@@ -14,9 +14,9 @@
 
 # Mod Firmware Pages
 
-[BleemSync](https://modmyclassic.com/bleemsync/)
+[BleemSync](https://modmyclassic.com/)
 
-[Project Eris](https://modmyclassic.com/project-eris/)
+[Project Eris](https://modmyclassic.com/)
 
 [AutoBleem](https://github.com/AKA-Axanar/AutoBleem)
 
