@@ -384,6 +384,6 @@ Copy all your `required` files to USB flash in:
 
 # Mods & Ports
 
-[Mods](https://modmyclassic.com/project-eris-mods/)
+[Mods](https://modmyclassic.com/)
 
 [Ports](https://gitlab.com/modmyclassic/ports)
