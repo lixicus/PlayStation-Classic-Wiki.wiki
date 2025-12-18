@@ -378,6 +378,8 @@
 
 [christianhaitian Repo](https://github.com/christianhaitian/retroarch-cores/tree/master/arm7hf)
 
+[kmfd's psc mini Repo](https://github.com/KMFDManic/AutoBleem-Xtreme/releases/)
+
 ## How to add Cores to Retroarch
 Unzip AllCores.zip file or move individual core files by copying the core files on the USB Drive in 
 
