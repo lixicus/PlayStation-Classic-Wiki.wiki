@@ -4,7 +4,7 @@ How to use
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 
@@ -32,7 +32,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
@@ -45,7 +45,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
@@ -61,7 +61,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
 Copy the .mod package to your USB to: USB:/project_eris/mods/
 Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 Turn off the PlaySation Classic and plug in USB to PC
@@ -78,7 +78,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
@@ -91,7 +91,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
 
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/` 
 
@@ -128,7 +128,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
@@ -147,7 +147,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install. (**Note: If you want to just play the shareware version you can ignore the rest of the steps**)
 4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
@@ -176,7 +176,7 @@ and copy it to: `USB:/project_eris/etc/project_eris/SUP/launchers/duke3d/`
 How to use
 
 Project ERIS (PlayStation Classic)
-1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
  **(You can play the shareware version as is or continue to add the full game)**
@@ -189,7 +189,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/) 
+1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports) 
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/` 
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 
@@ -206,7 +206,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://modmyclassic.com/project-eris-mods/)
+1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
