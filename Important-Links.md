@@ -26,6 +26,8 @@
 
 [PlayStation Classic root shell through UART serial](https://gist.github.com/yifanlu/3e815170efd78ab6e75ef2da8ba8c792)
 
+[PlayStation Classic root shell through UART serial backup](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Files/start.sh)
+
 # Reddit Community Pages
 
 [r/PlaystationClassic](https://www.reddit.com/r/PlaystationClassic/)
