@@ -30,7 +30,7 @@
 </tr>
 <tr>
 <td align="left">Project Eris</td>
-<td align="left"><a href="https://classicmodscloud.com/project_eris/Project_Eris-v1.0.0-fb9d576.zip" rel="nofollow">Download</a></td>
+<td align="left"><a href="https://modmyclassic.com/wp-content/uploads/2025/08/Project_Eris-v1.0.0-fb9d576.zip" rel="nofollow">Download</a></td>
 </tr>
 <tr>
 <td align="left">MiniTool Partition Wizard</td>
