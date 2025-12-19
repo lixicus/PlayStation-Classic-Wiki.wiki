@@ -673,7 +673,8 @@ For wireless adapters
 
 # How to enable vibrations on controllers
 
-Enter RetroArch and hold select and up for 3 seconds.Youll be in xinput mode so your controller will work like an standard xbox pad with rumble.
+Enter RetroArch and hold <code> SELECT + UP </code> for 3 seconds.
+Then you will be in XINPUT mode so your controller will work like an standard xbox pad with rumble.
 
 # 8bitdo dongle. How to fix Wireless issues.
 
