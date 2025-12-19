@@ -362,7 +362,7 @@ Copy the theme files on the USB in the root THEME folder.
 
 # Project Eris Themes
 
-[Custom Themes](https://modmyclassic.com/wiki/index.php?title=PlayStation_Classic#Themes)
+[Custom Themes](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Files/psc-theme-hd-v1.0.zip)
 
 # How to make a custom Project Eris Theme
 
