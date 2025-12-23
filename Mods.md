@@ -45,7 +45,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
+1. Download the .mod package from [the mods page](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Files/ioquake3_1.3.6_SONYPSC-b0cde4d.mod)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
@@ -150,7 +150,7 @@ Project ERIS (PlayStation Classic)
 1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install. (**Note: If you want to just play the shareware version you can ignore the rest of the steps**)
-4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
+4. Turn off the PlayStation Classic and plug in USB to PC (OR using SFTP...)
 5. Copy your copy the files **DUKE3D.GRP** and **DUKE.RTS** from one of the following locations:
 
   -   _Duke Nukem 3D: 20th Anniversary World Tour_ on Steam: _<path to Steam Library>\SteamApps\common\Duke Nukem 3D Twentieth Anniversary World Tour_.
@@ -180,7 +180,7 @@ Project ERIS (PlayStation Classic)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
  **(You can play the shareware version as is or continue to add the full game)**
-4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...) 
+4. Turn off the PlayStation Classic and plug in USB to PC (OR using SFTP...) 
 5. Delete all the shareware game files in: `USB:/project_eris/etc/project_eris/SUP/launchers/corsixth/corsix-th_data/HOSP/` and copy & paste all your Theme Hospital game files in the same location. 
 
 # PPSSPP (Standalone PSP Emulator)
@@ -189,7 +189,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports) 
+1. Download the .mod package from [the mods page](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Files/ppsspp_1.9.3_SONYPSC-2a76633.mod) 
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/` 
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 
@@ -209,7 +209,7 @@ Project ERIS (PlayStation Classic)
 1. Download the .mod package from [the mods page](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Files/win311_1.0.0_SONYPSC-cfb0146.mod)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
-4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
+4. Turn off the PlayStation Classic and plug in USB to PC (OR using SFTP...)
 5. Extract all the 6 Windows 3.11 install floppy disks to `USB:/project_eris/etc/project_eris/SUP/launchers/win311/application/INSTALL/` (You can use 7zip to do this)
 6. (Optional) You can add extra DOS program/games to `USB:/project_eris/etc/project_eris/SUP/launchers/win311/application/`
 7. (Optional) DOSBox is mainly intended to be used with a Keyboard (and mouse if needed). However it does come with controller support through a file called `mapper.txt` you can create/edit your own `mapper.txt` to use within your DOSBox application
