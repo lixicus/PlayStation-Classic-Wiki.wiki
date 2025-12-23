@@ -61,10 +61,10 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
+Download the .mod package from [the mods page](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Files/xash3d_0.9.8_SONYPSC-ebc3a41.mod)
 Copy the .mod package to your USB to: USB:/project_eris/mods/
 Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
-Turn off the PlaySation Classic and plug in USB to PC
+Turn off the PlayStation Classic and plug in USB to PC
 You need to copy and paste all the contents of your valve directory within your copy of Half Life 1  to: USB:/project_eris/etc/project_eris/SUP/launchers/xash3d/xash/valve/ BUT YOU MUST NOT OVERWRITE ANY FILES WHEN ASKED. JUST SKIP
 
 If for some reason you copied your local valve folder over to the xash3d directory and DID overwrite the files. You can install the mod again following steps 1-2 and it should resolve your issue.
@@ -128,10 +128,10 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
+1. Download the .mod package from [the mods page](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Files/devilutionx_2.5.0.4_SONYPSC-04e4123.mod)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
-4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
+4. Turn off the PlayStation Classic and plug in USB to PC (OR using SFTP...)
 5. Rename your `DIABDAT.MPQ` to all-lowercase (`diabdat.mpq`) and copy it to: `USB:/project_eris/etc/project_eris/SUP/launchers/devilutionx/`
 
 **Note: If you have issues, check that your diabdat.mpq file's MD5 checksum matches one of the following:**
@@ -206,7 +206,7 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
+1. Download the .mod package from [the mods page](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Files/win311_1.0.0_SONYPSC-cfb0146.mod)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
 4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
