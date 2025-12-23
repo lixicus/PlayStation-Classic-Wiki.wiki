@@ -78,10 +78,10 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
+1. Download the .mod package from [the mods page](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Files/wolf4sdlsd_1.0.0_SONYPSC-c7a922f.mod)
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/`
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install.
-4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...)
+4. Turn off the PlayStation Classic and plug in USB to PC (OR using SFTP...)
 5. You need to copy and rename all your  `.SOD` files so they are ALL lowercase (including file extension)
 6. Copy all your `.sod` files to: `USB:/project_eris/etc/project_eris/SUP/launchers/wolf4sdl_sd/`
 
@@ -91,15 +91,15 @@ How to use :
 
 Project ERIS (PlayStation Classic)
 
-1. Download the .mod package from [the Project ERIS mods page](https://gitlab.com/modmyclassic/ports)
+1. Download the .mod package from [the mods page](https://github.com/lixicus/PlayStation-Classic-Wiki/blob/main/Files/openlara_0.9.0_SONYPSC-8807901.mod)
 
 2. Copy the .mod package to your USB to: `USB:/project_eris/mods/` 
 
 3. Plug in and boot up the PlayStation Classic. Project ERIS will automatically install. 
 
-4. Turn off the PlaySation Classic and plug in USB to PC (OR using SFTP...) 
+4. Turn off the PlayStation Classic and plug in USB to PC (OR using SFTP...) 
 
-5. Copy yourTomb Raider 1 Game Data and Audio data to: `USB:/project_eris/etc/project_eris/SUP/launchers/openlara` 
+5. Copy your Tomb Raider 1 Game Data and Audio data to: `USB:/project_eris/etc/project_eris/SUP/launchers/openlara` 
 
   **For example, if you use the PSX version:**
   - `USB:/project_eris/etc/project_eris/SUP/launchers/openlara/DELDATA/`
