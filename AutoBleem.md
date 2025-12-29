@@ -75,3 +75,20 @@ This software uses some parts of code based on open licences:
 UNECM - Copyright (C) 2002 Neill Corlett (GPLv2) (unecm.c)
 
 RetroBoot distribution of Retroarch - genderbent, cores by KMDFManic - All components of the distribution are licenced as described here: http://docs.libretro.com/development/licenses/
+
+# Frequently Asked Questions - FAQ
+
+My Console Crashes / Does not load AutoBleem / I can not play games / AutoBleem goes to black screen
+
+Get to our Discord for support.
+Can I extend this project ?
+
+Of course … it is fully open source using GPL3.0, also if you know any C++, SQL, Java or even how to make youtube videos talk to us on our Discord and join our team.
+I can not see my game
+
+AutoBleem does scan the game folder during boot and using smart algorithm it is trying to generate all files needed to run the game, but sometimes it fails. In this case AutoBleem WILL NOT ADD THE GAME to the MENU, so if you do not see your game … something is broken in it. The same rule is valid for other emulator cores in EvoUI
+Known Issues/Limitations
+
+    Encrypted PBP files are not loaded by PCSX … you can only use files created using Popstation/PSX2PSP software
+    Some games may not be properly discovered or have missing covers
+    To enable usage of shared Memory cards you need to run a game at least once before switching cards
