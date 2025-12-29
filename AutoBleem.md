@@ -1,3 +1,13 @@
+# AutoBleem - USB PlayStation Classic UI Launcher (WIP)
+
+Current version 0.7.1 Ultimate please update your installations [HERE](https://github.com/screemerpl/cbleemsync/releases)
+Please read this page before downloading AutoBleem [USB compatibility FAQ](https://github.com/screemerpl/cbleemsync/wiki/USB-compatibility-FAQ)
+For installation tutorial look on YouTube videos on channels: Patton Plays, Restalgia, Madlittlepixel and others.
+
+Join our discord server for support: https://discord.gg/AHUS3RM
+NOTE: You do not need to uninstall BleemSync 0.4/0.7/1.0/1.0.1 from your console prior to use AutoBleem. Prepare new USB stick with AutoBleem and it will work as expected.
+NOTE: If you already installed BleemSync 1.1 firmware in your PSC AutoBleem can be booted from rear USB port
+
 # About
 
 [AutoBleem](https://autobleem.github.io/) is a tool to make your PlayStation Classic more usefull. It is relatively safe way to add games , change look and feel, change advanced configuration of your mini console.
