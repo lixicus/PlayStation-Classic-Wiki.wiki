@@ -148,3 +148,7 @@ Sony released some (most? all?) of their software to be compliant with the GPL.
 * Tom Clancy's Rainbow Six
 * Twisted Metal
 * Wild Arms
+
+# Manual
+
+You can find the official [Manual](https://www.playstation.com/content/dam/global_pdc/en/corporate/support/manuals/ps-classic/SCPH-1000R_PS%20Classic_IM$en.pdf) here.
