@@ -15,7 +15,6 @@
 4. If you decided to use clean installer - download Cover Repository databases (three separate files for NTSC-U, PAL and NTSC-J)
 5. Copy Cover Repository databases into /{Your USB}/Autobleem/bin/db not needed if you downloaded full or region packages
 6. You may want to install additional themes … find them on reddit/autobleem.tk and copy to themes folder (follow folder structure)
-# How to add Mods to AutoBleem
 
 # How to do Automatic Games Scaning in AutoBleem
 
@@ -34,7 +33,26 @@ This version can also create those folders for you if you drop them directly to 
 
 There are databases attached to this file with all covers and metadata. Also AutoBleem will create folders to store your save data and configuration.
 
+# How to add Mods to AutoBleem
+
 # How to add Themes to AutoBleem
+
+# Database files
+
+General usage of database files
+
+The inital release package “Full version” DO contain Cover Repository databases. And this is probably everything you need to start your build. In case you want to make the installation small, doenload “Clean version” and then copy the databases to your USB dongle as on previous releases.
+
+Database is split into three separate files by region. If you do not for example plan to play JAP region games, you can install just US or PAL. The reason for that split is the file size. Original cover repository in 226x226 PNG was about 1GB in size. I managed to use a lot of optimisations and finally shrink this into much smaller size, but it still is bit big for a small USB dongle.
+
+The files are available on release page. Look for latest release for most updated databases.
+
+REMEBER COPY DATABASE FILES TO /Autobleem/bin/db folder on USB, not any other place
+Custom DB Updates
+
+We also created a tool to dump and reload all png files in one shot. The tool is available here [DOWNLOAD](https://github.com/autobleem/abcoverpacker)
+
+There is also a tool to edit cover databases available here [DOWNLOAD](https://github.com/autobleem/abCoverEdit)
 
 # Credits and links
 
