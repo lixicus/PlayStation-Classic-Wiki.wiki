@@ -384,6 +384,6 @@ Copy all your `required` files to USB flash in:
 
 # Mods & Ports
 
-[Mods](https://modmyclassic.com/)
+[Mods](https://github.com/lixicus/PlayStation-Classic-Wiki/wiki/Mods)
 
 [Ports](https://gitlab.com/modmyclassic/ports)
