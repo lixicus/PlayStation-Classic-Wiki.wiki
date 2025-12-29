@@ -1,1 +1,1 @@
-Playstation Classic Mini Wiki 2025
+Definitive Playstation Classic Mini Wiki - 2025
