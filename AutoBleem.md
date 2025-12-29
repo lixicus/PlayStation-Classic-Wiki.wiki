@@ -1,4 +1,4 @@
-# AutoBleem
+# About
 
 [AutoBleem](https://autobleem.github.io/) is a tool to make your PlayStation Classic more usefull. It is relatively safe way to add games , change look and feel, change advanced configuration of your mini console.
 # AutoBleem installation
