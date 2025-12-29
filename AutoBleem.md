@@ -36,3 +36,14 @@ There are databases attached to this file with all covers and metadata. Also Aut
 
 # How to add Themes to AutoBleem
 
+# Credits and links
+
+This software uses some parts of code based on open licences:
+
+[BleemSync](https://github.com/pathartl/BleemSync) - some parts of bash scripts were reused from early BleemSync code. The credits go to ModMyClassic team (DoctorDalek/pathartl, compscom, Swingflip, cyanic and others).
+
+[SQLite](https://www.sqlite.org/index.html) (sqlite.c / sqlite.h) Public domain - no license
+
+UNECM - Copyright (C) 2002 Neill Corlett (GPLv2) (unecm.c)
+
+RetroBoot distribution of Retroarch - genderbent, cores by KMDFManic - All components of the distribution are licenced as described here: http://docs.libretro.com/development/licenses/
